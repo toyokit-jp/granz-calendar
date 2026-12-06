@@ -1,0 +1,5355 @@
+{
+ "cohort": 2025,
+ "generated_from": "cohort2025-playlists.json (もち棚卸し 2026-12-06)",
+ "stats": {
+  "rows": 272,
+  "videos": 525,
+  "matched_videos": 368,
+  "unmatched_videos": 118,
+  "ambiguous_videos": 39,
+  "rows_with_video": 222,
+  "rows_both_halves": 135
+ },
+ "records": [
+  {
+   "key": "2021|2021-10-31|U08|TM|レビン|#",
+   "tab": 2021,
+   "date": "2021-10-31",
+   "grade": "U08",
+   "comp": "TM",
+   "opp": "レビン",
+   "num": "",
+   "videos": {
+    "single": "ZvIdTH6rnRQ"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2021|2021-10-31|U08|TM|ブレイブ|#",
+   "tab": 2021,
+   "date": "2021-10-31",
+   "grade": "U08",
+   "comp": "TM",
+   "opp": "ブレイブ",
+   "num": "",
+   "videos": {
+    "single": [
+     "EbWVeNdy8j4",
+     "zGTOyQoEoWo",
+     "02L96yhQQK4"
+    ]
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2021|2021-12-04|U08|小牧招待小牧市内交流戦|シリウス|#",
+   "tab": 2021,
+   "date": "2021-12-04",
+   "grade": "U08",
+   "comp": "小牧招待 小牧市内交流戦",
+   "opp": "シリウス",
+   "num": "",
+   "videos": {
+    "first": "AdRteP5ijGw",
+    "second": "3DM--w7aWQc"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2021|2021-12-04|U08|小牧招待小牧市内交流戦|ブレイブA|#",
+   "tab": 2021,
+   "date": "2021-12-04",
+   "grade": "U08",
+   "comp": "小牧招待 小牧市内交流戦",
+   "opp": "ブレイブA",
+   "num": "",
+   "videos": {
+    "first": "6Qg58qWjOH0",
+    "second": "7gqQvJ4B6hA"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2021|2021-12-04|U08|小牧招待小牧市内交流戦|三ツ渕|#",
+   "tab": 2021,
+   "date": "2021-12-04",
+   "grade": "U08",
+   "comp": "小牧招待 小牧市内交流戦",
+   "opp": "三ツ渕",
+   "num": "",
+   "videos": {
+    "first": "z5-UjsDVg_g",
+    "second": "RURQbHF_788"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2021|2021-12-04|U08|小牧招待小牧市内交流戦|小牧南|#",
+   "tab": 2021,
+   "date": "2021-12-04",
+   "grade": "U08",
+   "comp": "小牧招待 小牧市内交流戦",
+   "opp": "小牧南",
+   "num": "",
+   "videos": {
+    "first": "ly9R2Tn0EPI",
+    "second": "CPLSCLVSKcI"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2022|2022-07-03|U09|ナカジツカップ|TIGREY|#",
+   "tab": 2022,
+   "date": "2022-07-03",
+   "grade": "U09",
+   "comp": "ナカジツカップ",
+   "opp": "TIGREY",
+   "num": "",
+   "videos": {
+    "first": "7t8t-ckZahU"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2022|2022-09-03|U09|ナカジツカップ|TIGREY|#",
+   "tab": 2022,
+   "date": "2022-09-03",
+   "grade": "U09",
+   "comp": "ナカジツカップ",
+   "opp": "TIGREY",
+   "num": "",
+   "videos": {
+    "first": "pibhUAwQCZg",
+    "second": "jRusBTEr8Oc"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2022|2022-11-03|U09|東尾張リーグキッズエリート・U9交流戦|アクア尾東|#1",
+   "tab": 2022,
+   "date": "2022-11-03",
+   "grade": "U09",
+   "comp": "東尾張リーグ キッズエリート・U9交流戦",
+   "opp": "アクア尾東",
+   "num": "1",
+   "videos": {
+    "first": "7KryfDFEBsI",
+    "second": "Tls_iuVMLdw"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2022|2022-11-03|U09|東尾張リーグキッズエリート・U9交流戦|西枇|#3",
+   "tab": 2022,
+   "date": "2022-11-03",
+   "grade": "U09",
+   "comp": "東尾張リーグ キッズエリート・U9交流戦",
+   "opp": "西枇",
+   "num": "3",
+   "videos": {
+    "first": "WtWKze-v6p4",
+    "second": "Ezcm79wRCFw"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2022|2022-11-03|U09|東尾張リーグキッズエリート・U9交流戦|ひかりB|#5",
+   "tab": 2022,
+   "date": "2022-11-03",
+   "grade": "U09",
+   "comp": "東尾張リーグ キッズエリート・U9交流戦",
+   "opp": "ひかりB",
+   "num": "5",
+   "videos": {
+    "first": "_5RMM70Niv0",
+    "second": "XSj_keKIf4M"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2022|2022-11-03|U09|東尾張リーグキッズエリート・U9交流戦|FIT|#7",
+   "tab": 2022,
+   "date": "2022-11-03",
+   "grade": "U09",
+   "comp": "東尾張リーグ キッズエリート・U9交流戦",
+   "opp": "FIT",
+   "num": "7",
+   "videos": {
+    "first": "uICjhmODsTw",
+    "second": "JpeaEVOEKFU"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2022|2022-11-12|U09|TM|ACRS|#2",
+   "tab": 2022,
+   "date": "2022-11-12",
+   "grade": "U09",
+   "comp": "TM",
+   "opp": "ACRS",
+   "num": "2",
+   "videos": {
+    "single": [
+     "F5OL0Uh5rw0",
+     "nmYUhOLC0D0",
+     "TLo_iBglBSU",
+     "b88BH10sCTU"
+    ]
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2022|2022-12-10|U09|大口カップ|扶桑|#1",
+   "tab": 2022,
+   "date": "2022-12-10",
+   "grade": "U09",
+   "comp": "大口カップ",
+   "opp": "扶桑",
+   "num": "1",
+   "videos": {
+    "first": "12cQyT4Cojw",
+    "second": "ZNIVC_X3iZc"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2022|2022-12-10|U09|大口カップ|豊山|#2",
+   "tab": 2022,
+   "date": "2022-12-10",
+   "grade": "U09",
+   "comp": "大口カップ",
+   "opp": "豊山",
+   "num": "2",
+   "videos": {
+    "first": "XemlFXX4RHk",
+    "second": "gPWU2zTunGM"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2022|2023-01-22|U09|東尾張リーグ|ひかりB|#2",
+   "tab": 2022,
+   "date": "2023-01-22",
+   "grade": "U09",
+   "comp": "東尾張リーグ",
+   "opp": "ひかりB",
+   "num": "2",
+   "videos": {
+    "first": "Rt3vjgH5g1c",
+    "second": "rXdqgbYXX3s"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2022|2023-01-22|U09|TM|ひかりB|#3",
+   "tab": 2022,
+   "date": "2023-01-22",
+   "grade": "U09",
+   "comp": "TM",
+   "opp": "ひかりB",
+   "num": "3",
+   "videos": {
+    "single": "VBASW1qlU9c"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2022|2023-01-28|U09|プレジールカップ予選|プレジールB|#1",
+   "tab": 2022,
+   "date": "2023-01-28",
+   "grade": "U09",
+   "comp": "プレジールカップ 予選",
+   "opp": "プレジールB",
+   "num": "1",
+   "videos": {
+    "first": "vyDuoOC6kyY",
+    "second": "KkiVVkH3z8E"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2022|2023-01-28|U09|プレジールカップ予選|聖隷ホワイト|#2",
+   "tab": 2022,
+   "date": "2023-01-28",
+   "grade": "U09",
+   "comp": "プレジールカップ 予選",
+   "opp": "聖隷ホワイト",
+   "num": "2",
+   "videos": {
+    "first": "KCf9DBP47ww",
+    "second": "4j6-umQrwGE"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2022|2023-01-28|U09|プレジールカップ順位決定戦|シータス愛知|#3",
+   "tab": 2022,
+   "date": "2023-01-28",
+   "grade": "U09",
+   "comp": "プレジールカップ 順位決定戦",
+   "opp": "シータス愛知",
+   "num": "3",
+   "videos": {
+    "first": "JdncNJrrExg",
+    "second": "h8b_bn6W_6U"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2022|2023-01-28|U09|プレジールカップ順位決定戦|アズーリ豊橋SC|#4",
+   "tab": 2022,
+   "date": "2023-01-28",
+   "grade": "U09",
+   "comp": "プレジールカップ 順位決定戦",
+   "opp": "アズーリ豊橋SC",
+   "num": "4",
+   "videos": {
+    "first": "LCMnnqeRL8k",
+    "second": "kNJNOc7OI98"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2022|2023-02-23|U09|マリンカップ|長久手|#1",
+   "tab": 2022,
+   "date": "2023-02-23",
+   "grade": "U09",
+   "comp": "マリンカップ",
+   "opp": "長久手",
+   "num": "1",
+   "videos": {
+    "first": "pIVHChScfL0",
+    "second": "aA_k0BUXPxw"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2022|2023-02-23|U09|マリンカップ|シルフィード|#2",
+   "tab": 2022,
+   "date": "2023-02-23",
+   "grade": "U09",
+   "comp": "マリンカップ",
+   "opp": "シルフィード",
+   "num": "2",
+   "videos": {
+    "first": "SUx_syFQC4M",
+    "second": "m-PwnvqUUFY"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2023-04-16|U10|OKAYAカップ予選|プレジール|#1",
+   "tab": 2023,
+   "date": "2023-04-16",
+   "grade": "U10",
+   "comp": "OKAYAカップ 予選",
+   "opp": "プレジール",
+   "num": "1",
+   "videos": {
+    "first": "8qShrGpxYrg",
+    "second": "EP11cB3Tn5k"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2023-04-16|U10|TM|プレジール|#3",
+   "tab": 2023,
+   "date": "2023-04-16",
+   "grade": "U10",
+   "comp": "TM",
+   "opp": "プレジール",
+   "num": "3",
+   "videos": {
+    "single": "jBPyskNC7XQ"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2023-04-16|U10|TM|プレジール|#4",
+   "tab": 2023,
+   "date": "2023-04-16",
+   "grade": "U10",
+   "comp": "TM",
+   "opp": "プレジール",
+   "num": "4",
+   "videos": {
+    "single": "aHI4JjmJe8o"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2023-04-16|U10|TM|プレジール|#5",
+   "tab": 2023,
+   "date": "2023-04-16",
+   "grade": "U10",
+   "comp": "TM",
+   "opp": "プレジール",
+   "num": "5",
+   "videos": {
+    "single": "t3JxCAw8nnc"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2023-04-16|U10|TM|プレジール|#6",
+   "tab": 2023,
+   "date": "2023-04-16",
+   "grade": "U10",
+   "comp": "TM",
+   "opp": "プレジール",
+   "num": "6",
+   "videos": {
+    "single": "5oeSyq_E1k0"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2023-05-03|U10|TM|トライル|#7",
+   "tab": 2023,
+   "date": "2023-05-03",
+   "grade": "U10",
+   "comp": "TM",
+   "opp": "トライル",
+   "num": "7",
+   "videos": {
+    "single": "15oFer5jd20"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2023-05-03|U10|TM|トライル|#8",
+   "tab": 2023,
+   "date": "2023-05-03",
+   "grade": "U10",
+   "comp": "TM",
+   "opp": "トライル",
+   "num": "8",
+   "videos": {
+    "single": "QbIxXEl0pNw"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2023-05-03|U10|TM|トライル|#9",
+   "tab": 2023,
+   "date": "2023-05-03",
+   "grade": "U10",
+   "comp": "TM",
+   "opp": "トライル",
+   "num": "9",
+   "videos": {
+    "single": "2VZ6UmOA_6o"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2023-05-03|U10|TM|トライル|#10",
+   "tab": 2023,
+   "date": "2023-05-03",
+   "grade": "U10",
+   "comp": "TM",
+   "opp": "トライル",
+   "num": "10",
+   "videos": {
+    "single": "MxNn73OppwQ"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2023-05-03|U10|TM|トライル|#11",
+   "tab": 2023,
+   "date": "2023-05-03",
+   "grade": "U10",
+   "comp": "TM",
+   "opp": "トライル",
+   "num": "11",
+   "videos": {
+    "single": "IVXezmVwLjU"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2023-05-03|U10|TM|トライル|#12",
+   "tab": 2023,
+   "date": "2023-05-03",
+   "grade": "U10",
+   "comp": "TM",
+   "opp": "トライル",
+   "num": "12",
+   "videos": {
+    "single": "O1uummuBfB0"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2023-05-28|U10|若シャチリーグ|西枇|#1",
+   "tab": 2023,
+   "date": "2023-05-28",
+   "grade": "U10",
+   "comp": "若シャチリーグ",
+   "opp": "西枇",
+   "num": "1",
+   "videos": {
+    "first": "g8cdnAfCiE4",
+    "second": "eFGDHzGLzrY"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2023-05-28|U10|若シャチリーグ|西春|#2",
+   "tab": 2023,
+   "date": "2023-05-28",
+   "grade": "U10",
+   "comp": "若シャチリーグ",
+   "opp": "西春",
+   "num": "2",
+   "videos": {
+    "first": "SRoQcpcKMoM",
+    "second": "vSnfTolWo6Y"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2023-06-04|U10|東尾張リーグ|WING|#1",
+   "tab": 2023,
+   "date": "2023-06-04",
+   "grade": "U10",
+   "comp": "東尾張リーグ",
+   "opp": "WING",
+   "num": "1",
+   "videos": {
+    "first": "CQosijKyScI",
+    "second": "9XyOlc9TPeQ"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2023-06-04|U10|東尾張リーグ|FIT|#2",
+   "tab": 2023,
+   "date": "2023-06-04",
+   "grade": "U10",
+   "comp": "東尾張リーグ",
+   "opp": "FIT",
+   "num": "2",
+   "videos": {
+    "first": "q3ShFPnL9qk",
+    "second": "rk6PorivrSM"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2023-07-17|U10|東尾張リーグ|米野|#3",
+   "tab": 2023,
+   "date": "2023-07-17",
+   "grade": "U10",
+   "comp": "東尾張リーグ",
+   "opp": "米野",
+   "num": "3",
+   "videos": {
+    "first": "mIYiYPce7g0",
+    "second": "u__L582VAcM"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2023-07-17|U10|東尾張リーグ|瀬戸NFC|#4",
+   "tab": 2023,
+   "date": "2023-07-17",
+   "grade": "U10",
+   "comp": "東尾張リーグ",
+   "opp": "瀬戸NFC",
+   "num": "4",
+   "videos": {
+    "first": "Bh7aCjFBsRE",
+    "second": "KaTmUohRrJE"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2023-07-23|U10|TM|大口|#20",
+   "tab": 2023,
+   "date": "2023-07-23",
+   "grade": "U10",
+   "comp": "TM",
+   "opp": "大口",
+   "num": "20",
+   "videos": {
+    "single": "1yP9sEsGRbg"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2023-07-23|U10|TM|大口|#21",
+   "tab": 2023,
+   "date": "2023-07-23",
+   "grade": "U10",
+   "comp": "TM",
+   "opp": "大口",
+   "num": "21",
+   "videos": {
+    "single": "dlL4sFF-M_k"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2023-09-03|U10|東尾張リーグ|フェルボールB|#5",
+   "tab": 2023,
+   "date": "2023-09-03",
+   "grade": "U10",
+   "comp": "東尾張リーグ",
+   "opp": "フェルボールB",
+   "num": "5",
+   "videos": {
+    "first": "BHrDyaxcT40",
+    "second": "saZxQv1PMC0"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2023-09-03|U10|TM|ブレイブ|#22",
+   "tab": 2023,
+   "date": "2023-09-03",
+   "grade": "U10",
+   "comp": "TM",
+   "opp": "ブレイブ",
+   "num": "22",
+   "videos": {
+    "single": "cPWBURIPkJM"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2023-09-03|U10|TM|ブレイブ|#23",
+   "tab": 2023,
+   "date": "2023-09-03",
+   "grade": "U10",
+   "comp": "TM",
+   "opp": "ブレイブ",
+   "num": "23",
+   "videos": {
+    "single": "lAsE9oU1hv0"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2023-09-09|U10|東尾張リーグ|ブレイブ|#6",
+   "tab": 2023,
+   "date": "2023-09-09",
+   "grade": "U10",
+   "comp": "東尾張リーグ",
+   "opp": "ブレイブ",
+   "num": "6",
+   "videos": {
+    "first": "c0N-LboyV7U",
+    "second": "CNsju_Ae2AU"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2023-09-09|U10|東尾張リーグ|東郷|#7",
+   "tab": 2023,
+   "date": "2023-09-09",
+   "grade": "U10",
+   "comp": "東尾張リーグ",
+   "opp": "東郷",
+   "num": "7",
+   "videos": {
+    "first": "ca4VWrv-2D4",
+    "second": "iKMuHESpytM"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2023-09-09|U10|TM|ブレイブ|#24",
+   "tab": 2023,
+   "date": "2023-09-09",
+   "grade": "U10",
+   "comp": "TM",
+   "opp": "ブレイブ",
+   "num": "24",
+   "videos": {
+    "single": "Bp43RM1qs04"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2023-09-09|U10|TM|東郷|#25",
+   "tab": 2023,
+   "date": "2023-09-09",
+   "grade": "U10",
+   "comp": "TM",
+   "opp": "東郷",
+   "num": "25",
+   "videos": {
+    "single": "NVQJ9TWIQ5Y"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2023-10-07|U10|小牧市市民大会予選|米野B|#1",
+   "tab": 2023,
+   "date": "2023-10-07",
+   "grade": "U10",
+   "comp": "小牧市市民大会 予選",
+   "opp": "米野B",
+   "num": "1",
+   "videos": {
+    "first": "IN8829_6-2M",
+    "second": "uGD3iCcvLpc"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2023-10-07|U10|小牧市市民大会予選|ブレイブW|#2",
+   "tab": 2023,
+   "date": "2023-10-07",
+   "grade": "U10",
+   "comp": "小牧市市民大会 予選",
+   "opp": "ブレイブW",
+   "num": "2",
+   "videos": {
+    "first": "Rh35NvaNkHI",
+    "second": "tme_Dvddhkk"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2023-10-22|U10|若シャチリーグ|米野|#4",
+   "tab": 2023,
+   "date": "2023-10-22",
+   "grade": "U10",
+   "comp": "若シャチリーグ",
+   "opp": "米野",
+   "num": "4",
+   "videos": {
+    "first": "xdKQQpYuOEQ",
+    "second": "cIE0FV5ZLvk"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2023-10-22|U10|若シャチリーグ|扶桑W|#5",
+   "tab": 2023,
+   "date": "2023-10-22",
+   "grade": "U10",
+   "comp": "若シャチリーグ",
+   "opp": "扶桑W",
+   "num": "5",
+   "videos": {
+    "first": "fNJKwxklEnM",
+    "second": "wJzZk7tsMYw"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2023-10-29|U10|小牧市市民大会決勝|三ツ渕W|#3",
+   "tab": 2023,
+   "date": "2023-10-29",
+   "grade": "U10",
+   "comp": "小牧市市民大会 決勝",
+   "opp": "三ツ渕W",
+   "num": "3",
+   "videos": {
+    "first": "XJvZd_-dJXs",
+    "second": "l3o5ZK1RjIo"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2023-10-29|U10|小牧市市民大会決勝|米野|#4",
+   "tab": 2023,
+   "date": "2023-10-29",
+   "grade": "U10",
+   "comp": "小牧市市民大会 決勝",
+   "opp": "米野",
+   "num": "4",
+   "videos": {
+    "first": "ZxGS-d0_okI",
+    "second": "12x3mDh4CPk"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2023-10-29|U10|小牧市市民大会決勝|小牧南W|#5",
+   "tab": 2023,
+   "date": "2023-10-29",
+   "grade": "U10",
+   "comp": "小牧市市民大会 決勝",
+   "opp": "小牧南W",
+   "num": "5",
+   "videos": {
+    "first": "RkCxvPOPi44",
+    "second": "5g_ZoNr_Ntw"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2023-11-26|U10|東尾張リーグ|小牧南|#8",
+   "tab": 2023,
+   "date": "2023-11-26",
+   "grade": "U10",
+   "comp": "東尾張リーグ",
+   "opp": "小牧南",
+   "num": "8",
+   "videos": {
+    "first": "IUp0-xaTfZo",
+    "second": "jj3DiCXaxR8"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2023-11-26|U10|東尾張リーグ|豊明少年|#9",
+   "tab": 2023,
+   "date": "2023-11-26",
+   "grade": "U10",
+   "comp": "東尾張リーグ",
+   "opp": "豊明少年",
+   "num": "9",
+   "videos": {
+    "first": "k8nHXg1RgjU",
+    "second": "1Z0ZLwyDMBI"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2023-12-10|U10|若シャチリーグ|ユニコ|#8",
+   "tab": 2023,
+   "date": "2023-12-10",
+   "grade": "U10",
+   "comp": "若シャチリーグ",
+   "opp": "ユニコ",
+   "num": "8",
+   "videos": {
+    "first": "XGeQ_v1-x_0",
+    "second": "e9YwvJyxt9c"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2023-12-10|U10|若シャチリーグ|大口|#9",
+   "tab": 2023,
+   "date": "2023-12-10",
+   "grade": "U10",
+   "comp": "若シャチリーグ",
+   "opp": "大口",
+   "num": "9",
+   "videos": {
+    "first": "zSTeFpDttEg",
+    "second": "LL6bVLxUKEw"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2023-12-10|U10|TM|ユニコ|#26",
+   "tab": 2023,
+   "date": "2023-12-10",
+   "grade": "U10",
+   "comp": "TM",
+   "opp": "ユニコ",
+   "num": "26",
+   "videos": {
+    "single": "3T5ruIxDpIw"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2023-12-10|U10|TM|大口|#27",
+   "tab": 2023,
+   "date": "2023-12-10",
+   "grade": "U10",
+   "comp": "TM",
+   "opp": "大口",
+   "num": "27",
+   "videos": {
+    "single": "0wPEWpD5B2o"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2023-12-16|U10|東尾張リーグ|師勝|#10",
+   "tab": 2023,
+   "date": "2023-12-16",
+   "grade": "U10",
+   "comp": "東尾張リーグ",
+   "opp": "師勝",
+   "num": "10",
+   "videos": {
+    "first": "psOLPfCa4Z4",
+    "second": "mD46EkWAe3U"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2023-12-16|U10|東尾張リーグ|ジリーノ|#11",
+   "tab": 2023,
+   "date": "2023-12-16",
+   "grade": "U10",
+   "comp": "東尾張リーグ",
+   "opp": "ジリーノ",
+   "num": "11",
+   "videos": {
+    "first": "OU3QQekiuGk",
+    "second": "Vb6J4CvIc7A"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2024-01-06|U10|東春信用金庫杯|春日井白山|#1",
+   "tab": 2023,
+   "date": "2024-01-06",
+   "grade": "U10",
+   "comp": "東春信用金庫杯",
+   "opp": "春日井白山",
+   "num": "1",
+   "videos": {
+    "first": "XayhDWbngTA",
+    "second": "ZSbpXz74f3w"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2024-01-06|U10|東春信用金庫杯|岩倉北部|#2",
+   "tab": 2023,
+   "date": "2024-01-06",
+   "grade": "U10",
+   "comp": "東春信用金庫杯",
+   "opp": "岩倉北部",
+   "num": "2",
+   "videos": {
+    "first": "YR9wJyEO6E0",
+    "second": "S6h1p1dr9Hk"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2024-01-14|U10|若シャチリーグ|岩倉フォルテ|#10",
+   "tab": 2023,
+   "date": "2024-01-14",
+   "grade": "U10",
+   "comp": "若シャチリーグ",
+   "opp": "岩倉フォルテ",
+   "num": "10",
+   "videos": {
+    "first": "b_CGh9g7uIk",
+    "second": "W2NwIXgFI3I"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2024-01-14|U10|若シャチリーグ|西枇|#11",
+   "tab": 2023,
+   "date": "2024-01-14",
+   "grade": "U10",
+   "comp": "若シャチリーグ",
+   "opp": "西枇",
+   "num": "11",
+   "videos": {
+    "first": "vcYigRo_g40",
+    "second": "vquWEffvYLM",
+    "pk": "t3l7d8tWoVw"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2024-01-14|U10|TM|岩倉フォルテ|#28",
+   "tab": 2023,
+   "date": "2024-01-14",
+   "grade": "U10",
+   "comp": "TM",
+   "opp": "岩倉フォルテ",
+   "num": "28",
+   "videos": {
+    "single": "wzPsEWqc--U"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2024-01-14|U10|TM|西枇|#29",
+   "tab": 2023,
+   "date": "2024-01-14",
+   "grade": "U10",
+   "comp": "TM",
+   "opp": "西枇",
+   "num": "29",
+   "videos": {
+    "single": "-jkiumsX1Tw"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2024-01-27|U10|東尾張リーグ|TIGREY|#12",
+   "tab": 2023,
+   "date": "2024-01-27",
+   "grade": "U10",
+   "comp": "東尾張リーグ",
+   "opp": "TIGREY",
+   "num": "12",
+   "videos": {
+    "first": "dLeMBUkk79s",
+    "second": "GoEjVwahMhg"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2024-01-27|U10|TM|TIGREY|#30",
+   "tab": 2023,
+   "date": "2024-01-27",
+   "grade": "U10",
+   "comp": "TM",
+   "opp": "TIGREY",
+   "num": "30",
+   "videos": {
+    "single": "SU8sLCEQlhE"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2024-01-27|U10|TM|TIGREY|#31",
+   "tab": 2023,
+   "date": "2024-01-27",
+   "grade": "U10",
+   "comp": "TM",
+   "opp": "TIGREY",
+   "num": "31",
+   "videos": {
+    "single": "nJ9nhI7aRtI"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2024-02-04|U10|東尾張リーグ|ニュータウン|#13",
+   "tab": 2023,
+   "date": "2024-02-04",
+   "grade": "U10",
+   "comp": "東尾張リーグ",
+   "opp": "ニュータウン",
+   "num": "13",
+   "videos": {
+    "first": "Afm9_zCXy5g",
+    "second": "ReoshnVXWKY"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2024-02-04|U10|東尾張リーグ|長久手R|#13",
+   "tab": 2023,
+   "date": "2024-02-04",
+   "grade": "U10",
+   "comp": "東尾張リーグ",
+   "opp": "長久手R",
+   "num": "13",
+   "videos": {
+    "first": "96Xp1YATSy8",
+    "second": "guhBPLi7L7g"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2024-02-10|U10|若シャチリーグ|アジマ|#12",
+   "tab": 2023,
+   "date": "2024-02-10",
+   "grade": "U10",
+   "comp": "若シャチリーグ",
+   "opp": "アジマ",
+   "num": "12",
+   "videos": {
+    "first": "uWSIPvEuNhA",
+    "second": "anux76BI9W0"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2023|2024-02-10|U10|若シャチリーグ|小木|#12",
+   "tab": 2023,
+   "date": "2024-02-10",
+   "grade": "U10",
+   "comp": "若シャチリーグ",
+   "opp": "小木",
+   "num": "12",
+   "videos": {
+    "first": "9wDSYth1KY4",
+    "second": "hNZRFAEIojk"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2024-04-06|U11|イトウチャレンジカップ予選|西枇|#1",
+   "tab": 2024,
+   "date": "2024-04-06",
+   "grade": "U11",
+   "comp": "イトウチャレンジカップ 予選",
+   "opp": "西枇",
+   "num": "1",
+   "videos": {
+    "first": "XJezIQ5kF-w",
+    "second": "0WTPjE-zrO0"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2024-04-06|U11|イトウチャレンジカップ予選|GFC|#2",
+   "tab": 2024,
+   "date": "2024-04-06",
+   "grade": "U11",
+   "comp": "イトウチャレンジカップ 予選",
+   "opp": "GFC",
+   "num": "2",
+   "videos": {
+    "first": "ipski2IAD3M",
+    "second": "2Pc7ZuxlvDI"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2024-04-06|U11|イトウチャレンジカップ予選|尾張FC|#3",
+   "tab": 2024,
+   "date": "2024-04-06",
+   "grade": "U11",
+   "comp": "イトウチャレンジカップ 予選",
+   "opp": "尾張FC",
+   "num": "3",
+   "videos": {
+    "first": "LIstlxVOuw0",
+    "second": "chCvMmHv0f4"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2024-04-14|U11|全農杯予選|西枇|#1",
+   "tab": 2024,
+   "date": "2024-04-14",
+   "grade": "U11",
+   "comp": "全農杯 予選",
+   "opp": "西枇",
+   "num": "1",
+   "videos": {
+    "first": "4cYFtYfaNzM",
+    "second": "Sv8TzE9lTkU"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2024-04-14|U11|TM|西枇|#1",
+   "tab": 2024,
+   "date": "2024-04-14",
+   "grade": "U11",
+   "comp": "TM",
+   "opp": "西枇",
+   "num": "1",
+   "videos": {
+    "single": "WTrf0jAaHEI"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2024-04-14|U11|TM|西枇|#2",
+   "tab": 2024,
+   "date": "2024-04-14",
+   "grade": "U11",
+   "comp": "TM",
+   "opp": "西枇",
+   "num": "2",
+   "videos": {
+    "single": "JdgWLIiWxQ4"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2024-04-14|U11|TM|西枇|#3",
+   "tab": 2024,
+   "date": "2024-04-14",
+   "grade": "U11",
+   "comp": "TM",
+   "opp": "西枇",
+   "num": "3",
+   "videos": {
+    "single": "ExKioXUF4As"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2024-04-20|U11|イトウチャレンジカップ決勝|岩倉北部|#4",
+   "tab": 2024,
+   "date": "2024-04-20",
+   "grade": "U11",
+   "comp": "イトウチャレンジカップ 決勝",
+   "opp": "岩倉北部",
+   "num": "4",
+   "videos": {
+    "first": "JctUJwfciok",
+    "second": "Cx3yg3ePCVo"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2024-04-20|U11|イトウチャレンジカップ決勝|DIVINE|#5",
+   "tab": 2024,
+   "date": "2024-04-20",
+   "grade": "U11",
+   "comp": "イトウチャレンジカップ 決勝",
+   "opp": "DIVINE",
+   "num": "5",
+   "videos": {
+    "first": "cMFiqUlUOuw",
+    "second": "waHImyH8UEI"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2024-04-20|U11|イトウチャレンジカップ決勝|尾張FC|#6",
+   "tab": 2024,
+   "date": "2024-04-20",
+   "grade": "U11",
+   "comp": "イトウチャレンジカップ 決勝",
+   "opp": "尾張FC",
+   "num": "6",
+   "videos": {
+    "first": "WivqhoT8t5w",
+    "second": "2zIyilFYdl8"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2024-04-28|U11|全農杯予選|尾張旭|#2",
+   "tab": 2024,
+   "date": "2024-04-28",
+   "grade": "U11",
+   "comp": "全農杯 予選",
+   "opp": "尾張旭",
+   "num": "2",
+   "videos": {
+    "single": "QwAh6FTEhKY",
+    "first": "oOdlVjwhe-8",
+    "second": "D4pqiW6s3PA"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2024-05-19|U11|若シャチリーグ|扶桑|#1",
+   "tab": 2024,
+   "date": "2024-05-19",
+   "grade": "U11",
+   "comp": "若シャチリーグ",
+   "opp": "扶桑",
+   "num": "1",
+   "videos": {
+    "first": "jEqgzhuVs-Q",
+    "second": "be4w__fB9HY"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2024-05-19|U11|若シャチリーグ|師勝|#2",
+   "tab": 2024,
+   "date": "2024-05-19",
+   "grade": "U11",
+   "comp": "若シャチリーグ",
+   "opp": "師勝",
+   "num": "2",
+   "videos": {
+    "first": "9fSYB-P735k",
+    "second": "7gsjnkJv5II"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2024-06-08|U11|東尾張リーグ|神領B|#1",
+   "tab": 2024,
+   "date": "2024-06-08",
+   "grade": "U11",
+   "comp": "東尾張リーグ",
+   "opp": "神領B",
+   "num": "1",
+   "videos": {
+    "first": "au7Wy1oyBQY",
+    "second": "s-DPF6bDrDU"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2024-06-08|U11|東尾張リーグ|長久手RED|#2",
+   "tab": 2024,
+   "date": "2024-06-08",
+   "grade": "U11",
+   "comp": "東尾張リーグ",
+   "opp": "長久手RED",
+   "num": "2",
+   "videos": {
+    "first": "1f3ivg_TqKo",
+    "second": "VOtNQ8_88Uc"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2024-06-08|U11|TM|長久手RED|#7",
+   "tab": 2024,
+   "date": "2024-06-08",
+   "grade": "U11",
+   "comp": "TM",
+   "opp": "長久手RED",
+   "num": "7",
+   "videos": {
+    "single": "kyT0Vl7vX6I"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2024-07-06|U11|東尾張リーグ前期|ジリーノ|#3",
+   "tab": 2024,
+   "date": "2024-07-06",
+   "grade": "U11",
+   "comp": "東尾張リーグ 前期",
+   "opp": "ジリーノ",
+   "num": "3",
+   "videos": {
+    "first": "vXWYaevxUps",
+    "second": "IqKnvYDOoUA"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2024-07-21|U11|若シャチリーグ|西春A|#3",
+   "tab": 2024,
+   "date": "2024-07-21",
+   "grade": "U11",
+   "comp": "若シャチリーグ",
+   "opp": "西春A",
+   "num": "3",
+   "videos": {
+    "first": "iMrHSFM6FS0",
+    "second": "E6U-CW6jN8g"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2024-07-21|U11|若シャチリーグ|米野|#4",
+   "tab": 2024,
+   "date": "2024-07-21",
+   "grade": "U11",
+   "comp": "若シャチリーグ",
+   "opp": "米野",
+   "num": "4",
+   "videos": {
+    "first": "vhPI2ZdVRyk",
+    "second": "AVoc7xS0-a4"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2024-09-07|U11|若シャチリーグ|岩倉フォルテ|#5",
+   "tab": 2024,
+   "date": "2024-09-07",
+   "grade": "U11",
+   "comp": "若シャチリーグ",
+   "opp": "岩倉フォルテ",
+   "num": "5",
+   "videos": {
+    "first": "4yEQU6NIQnU",
+    "second": "dXiXHBpoziE"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2024-09-07|U11|TM|師勝|#8",
+   "tab": 2024,
+   "date": "2024-09-07",
+   "grade": "U11",
+   "comp": "TM",
+   "opp": "師勝",
+   "num": "8",
+   "videos": {
+    "single": "A46usjsl7Tk"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2024-09-07|U11|TM|師勝|#9",
+   "tab": 2024,
+   "date": "2024-09-07",
+   "grade": "U11",
+   "comp": "TM",
+   "opp": "師勝",
+   "num": "9",
+   "videos": {
+    "single": "BxhN-29g6jY"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2024-09-14|U11|新人戦|ブレイブ|#1",
+   "tab": 2024,
+   "date": "2024-09-14",
+   "grade": "U11",
+   "comp": "新人戦",
+   "opp": "ブレイブ",
+   "num": "1",
+   "videos": {
+    "first": "r7KLEnEQSWg",
+    "second": "GXVFD1MEKPk"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2024-09-14|U11|TM|ブレイブ|#10",
+   "tab": 2024,
+   "date": "2024-09-14",
+   "grade": "U11",
+   "comp": "TM",
+   "opp": "ブレイブ",
+   "num": "10",
+   "videos": {
+    "single": "nIUjfEEy-tw"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2024-09-14|U11|TM|ブレイブ|#11",
+   "tab": 2024,
+   "date": "2024-09-14",
+   "grade": "U11",
+   "comp": "TM",
+   "opp": "ブレイブ",
+   "num": "11",
+   "videos": {
+    "single": "xFUQjfO-3c0"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2024-09-14|U11|TM|ブレイブ|#12",
+   "tab": 2024,
+   "date": "2024-09-14",
+   "grade": "U11",
+   "comp": "TM",
+   "opp": "ブレイブ",
+   "num": "12",
+   "videos": {
+    "single": "BJ78tiA56Bg"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2024-09-14|U11|TM|ブレイブ|#13",
+   "tab": 2024,
+   "date": "2024-09-14",
+   "grade": "U11",
+   "comp": "TM",
+   "opp": "ブレイブ",
+   "num": "13",
+   "videos": {
+    "single": "ciiobnORhTI"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2024-09-15|U11|東尾張リーグ前期|小木|#5",
+   "tab": 2024,
+   "date": "2024-09-15",
+   "grade": "U11",
+   "comp": "東尾張リーグ 前期",
+   "opp": "小木",
+   "num": "5",
+   "videos": {
+    "first": "EQRoEf3SUoc",
+    "second": "FecAXlI4L7I"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2024-09-15|U11|東尾張リーグ前期|ニュータウン|#6",
+   "tab": 2024,
+   "date": "2024-09-15",
+   "grade": "U11",
+   "comp": "東尾張リーグ 前期",
+   "opp": "ニュータウン",
+   "num": "6",
+   "videos": {
+    "first": "_NBYXjrYzEI",
+    "second": "Yxv22PCXwfE"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2024-09-23|U11|新人戦|FIT|#2",
+   "tab": 2024,
+   "date": "2024-09-23",
+   "grade": "U11",
+   "comp": "新人戦",
+   "opp": "FIT",
+   "num": "2",
+   "videos": {
+    "first": "5ixP0_o1rc0",
+    "second": "CIVjWDZU-DU"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2024-09-23|U11|TM|鳥居松|#15",
+   "tab": 2024,
+   "date": "2024-09-23",
+   "grade": "U11",
+   "comp": "TM",
+   "opp": "鳥居松",
+   "num": "15",
+   "videos": {
+    "single": "wim0zNqEaqE"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2024-10-05|U11|小牧市市民大会予選|小牧南B|#1",
+   "tab": 2024,
+   "date": "2024-10-05",
+   "grade": "U11",
+   "comp": "小牧市市民大会 予選",
+   "opp": "小牧南B",
+   "num": "1",
+   "videos": {
+    "first": "eCuhJ6qp2vo",
+    "second": "Wlds_nYLsNs"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2024-10-05|U11|小牧市市民大会予選|小木|#4",
+   "tab": 2024,
+   "date": "2024-10-05",
+   "grade": "U11",
+   "comp": "小牧市市民大会 予選",
+   "opp": "小木",
+   "num": "4",
+   "videos": {
+    "first": "iVLp5EQekRk",
+    "second": "-tQWhVkuaKM"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2024-10-05|U11|小牧市市民大会予選|ブレイブB|#5",
+   "tab": 2024,
+   "date": "2024-10-05",
+   "grade": "U11",
+   "comp": "小牧市市民大会 予選",
+   "opp": "ブレイブB",
+   "num": "5",
+   "videos": {
+    "first": "oU6x-8i1TZM",
+    "second": "49p1jobW4Yw"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2024-11-23|U11|東尾張リーグ|西春B|#7",
+   "tab": 2024,
+   "date": "2024-11-23",
+   "grade": "U11",
+   "comp": "東尾張リーグ",
+   "opp": "西春B",
+   "num": "7",
+   "videos": {
+    "first": "yEmEUUe00eM",
+    "second": "gyYmqRRGRNg"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2024-11-23|U11|東尾張リーグ|清州|#8",
+   "tab": 2024,
+   "date": "2024-11-23",
+   "grade": "U11",
+   "comp": "東尾張リーグ",
+   "opp": "清州",
+   "num": "8",
+   "videos": {
+    "first": "rtBmg7xUhoA",
+    "second": "Ifyv1EBKFCA"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2024-12-07|U11|東尾張リーグ|小木|#9",
+   "tab": 2024,
+   "date": "2024-12-07",
+   "grade": "U11",
+   "comp": "東尾張リーグ",
+   "opp": "小木",
+   "num": "9",
+   "videos": {
+    "first": "KTkfEHxmVZY",
+    "second": "AdQRhlq2TKY"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2024-12-07|U11|東尾張リーグ|小牧南|#10",
+   "tab": 2024,
+   "date": "2024-12-07",
+   "grade": "U11",
+   "comp": "東尾張リーグ",
+   "opp": "小牧南",
+   "num": "10",
+   "videos": {
+    "first": "f4qKcq2JXR0",
+    "second": "Zc6QxZFWGaA"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2024-12-21|U11|毛受勝助杯予選|長久手A|#1",
+   "tab": 2024,
+   "date": "2024-12-21",
+   "grade": "U11",
+   "comp": "毛受勝助杯 予選",
+   "opp": "長久手A",
+   "num": "1",
+   "videos": {
+    "first": "g4iI5O5v1JA",
+    "second": "51oRIBLnljw"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2024-12-21|U11|毛受勝助杯予選|立待A|#2",
+   "tab": 2024,
+   "date": "2024-12-21",
+   "grade": "U11",
+   "comp": "毛受勝助杯 予選",
+   "opp": "立待A",
+   "num": "2",
+   "videos": {
+    "first": "QqTr9d2xO0w",
+    "second": "r6UfvfLH5Sw"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2024-12-21|U11|TM|立待B|#18",
+   "tab": 2024,
+   "date": "2024-12-21",
+   "grade": "U11",
+   "comp": "TM",
+   "opp": "立待B",
+   "num": "18",
+   "videos": {
+    "single": "OvtslYjB8Yg"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2024-12-21|U11|TM|立待B|#19",
+   "tab": 2024,
+   "date": "2024-12-21",
+   "grade": "U11",
+   "comp": "TM",
+   "opp": "立待B",
+   "num": "19",
+   "videos": {
+    "single": "Fh8hPHkCrhI"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2024-12-22|U11|毛受勝助杯3位T|陶原JFT|#3",
+   "tab": 2024,
+   "date": "2024-12-22",
+   "grade": "U11",
+   "comp": "毛受勝助杯 3位T",
+   "opp": "陶原JFT",
+   "num": "3",
+   "videos": {
+    "first": "cbM4_Tv69t4",
+    "second": "Nb4rPhLzenE"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2024-12-22|U11|毛受勝助杯3位T|立待B|#4",
+   "tab": 2024,
+   "date": "2024-12-22",
+   "grade": "U11",
+   "comp": "毛受勝助杯 3位T",
+   "opp": "立待B",
+   "num": "4",
+   "videos": {
+    "first": "-vQ3ExMQ5l0",
+    "second": "uh-aJQeroLI",
+    "pk": "v3382VsMY0I"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2024-12-22|U11|TM|立待B|#20",
+   "tab": 2024,
+   "date": "2024-12-22",
+   "grade": "U11",
+   "comp": "TM",
+   "opp": "立待B",
+   "num": "20",
+   "videos": {
+    "single": "rhWydgJoNFc"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2025-01-05|U11|コパ犬山|大口|#1",
+   "tab": 2024,
+   "date": "2025-01-05",
+   "grade": "U11",
+   "comp": "コパ犬山",
+   "opp": "大口",
+   "num": "1",
+   "videos": {
+    "first": "NUygF6ucjIE",
+    "second": "sEFCgtyZ_qo"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2025-01-05|U11|コパ犬山|犬山南|#2",
+   "tab": 2024,
+   "date": "2025-01-05",
+   "grade": "U11",
+   "comp": "コパ犬山",
+   "opp": "犬山南",
+   "num": "2",
+   "videos": {
+    "first": "nsJO2nAnHjA",
+    "second": "sqNkghGuu-A"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2025-01-05|U11|TM|大治SSS|#21",
+   "tab": 2024,
+   "date": "2025-01-05",
+   "grade": "U11",
+   "comp": "TM",
+   "opp": "大治SSS",
+   "num": "21",
+   "videos": {
+    "single": "xnrZHFxRV8s"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2025-01-11|U11|若シャチリーグ|西春|#7",
+   "tab": 2024,
+   "date": "2025-01-11",
+   "grade": "U11",
+   "comp": "若シャチリーグ",
+   "opp": "西春",
+   "num": "7",
+   "videos": {
+    "first": "CqdR2p9SxeE",
+    "second": "3JHke5ZYN6M"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2025-01-26|U11|若シャチリーグ|西枇|#8",
+   "tab": 2024,
+   "date": "2025-01-26",
+   "grade": "U11",
+   "comp": "若シャチリーグ",
+   "opp": "西枇",
+   "num": "8",
+   "videos": {
+    "first": "adaYxPU1OGc",
+    "second": "Wh6VvyY9N28"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2025-01-26|U11|TM|西春|#22",
+   "tab": 2024,
+   "date": "2025-01-26",
+   "grade": "U11",
+   "comp": "TM",
+   "opp": "西春",
+   "num": "22",
+   "videos": {
+    "first": "ZmKxDDpYPAQ"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2025-01-26|U11|TM|西春|#23",
+   "tab": 2024,
+   "date": "2025-01-26",
+   "grade": "U11",
+   "comp": "TM",
+   "opp": "西春",
+   "num": "23",
+   "videos": {
+    "second": "5vil6ZUBh5U"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2025-02-01|U11|東尾張リーグ|長久手WHITE|#11",
+   "tab": 2024,
+   "date": "2025-02-01",
+   "grade": "U11",
+   "comp": "東尾張リーグ",
+   "opp": "長久手WHITE",
+   "num": "11",
+   "videos": {
+    "first": "nPkQRbKu4xQ",
+    "second": "w6UETRdp788"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2025-02-01|U11|東尾張リーグ|プレジールB|#12",
+   "tab": 2024,
+   "date": "2025-02-01",
+   "grade": "U11",
+   "comp": "東尾張リーグ",
+   "opp": "プレジールB",
+   "num": "12",
+   "videos": {
+    "first": "EFMMPG2M4s8",
+    "second": "mx4nqpsYJyg"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2025-03-30|U11|TM|神領|#24",
+   "tab": 2024,
+   "date": "2025-03-30",
+   "grade": "U11",
+   "comp": "TM",
+   "opp": "神領",
+   "num": "24",
+   "videos": {
+    "single": "4B64o8Lfqn8"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2025-03-30|U11|TM|神領|#25",
+   "tab": 2024,
+   "date": "2025-03-30",
+   "grade": "U11",
+   "comp": "TM",
+   "opp": "神領",
+   "num": "25",
+   "videos": {
+    "single": "aph-o5F65PQ"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2025-03-30|U11|TM|神領|#26",
+   "tab": 2024,
+   "date": "2025-03-30",
+   "grade": "U11",
+   "comp": "TM",
+   "opp": "神領",
+   "num": "26",
+   "videos": {
+    "single": "1zOA2hQ9YNw"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2025-03-30|U11|TM|神領|#27",
+   "tab": 2024,
+   "date": "2025-03-30",
+   "grade": "U11",
+   "comp": "TM",
+   "opp": "神領",
+   "num": "27",
+   "videos": {
+    "single": "OzAX9-3GAho"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2025-03-30|U11|TM|神領|#28",
+   "tab": 2024,
+   "date": "2025-03-30",
+   "grade": "U11",
+   "comp": "TM",
+   "opp": "神領",
+   "num": "28",
+   "videos": {
+    "single": "2LiyF9BOiXY"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2025-03-30|U11|TM|神領|#29",
+   "tab": 2024,
+   "date": "2025-03-30",
+   "grade": "U11",
+   "comp": "TM",
+   "opp": "神領",
+   "num": "29",
+   "videos": {
+    "single": "uYH4osz8h9c"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2025-03-30|U11|TM|神領|#30",
+   "tab": 2024,
+   "date": "2025-03-30",
+   "grade": "U11",
+   "comp": "TM",
+   "opp": "神領",
+   "num": "30",
+   "videos": {
+    "single": "X-mBsInhTXs"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2024|2025-03-30|U11|TM|神領|#31",
+   "tab": 2024,
+   "date": "2025-03-30",
+   "grade": "U11",
+   "comp": "TM",
+   "opp": "神領",
+   "num": "31",
+   "videos": {
+    "single": "PPCkUdozH5Y"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-03-22|U12|若シャチリーグ|西枇|#1",
+   "tab": 2025,
+   "date": "2025-03-22",
+   "grade": "U12",
+   "comp": "若シャチリーグ",
+   "opp": "西枇",
+   "num": "1",
+   "videos": {
+    "first": "krYgJxxTmyc",
+    "second": "_kVtQ5TJ2Lg"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-03-22|U12|若シャチリーグ|大里東|#2",
+   "tab": 2025,
+   "date": "2025-03-22",
+   "grade": "U12",
+   "comp": "若シャチリーグ",
+   "opp": "大里東",
+   "num": "2",
+   "videos": {
+    "first": "rcfSzsSTB6E",
+    "second": "_ER6awaX7WE"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-04-05|U12|東尾張リーグ|シルフィード春日井|#1",
+   "tab": 2025,
+   "date": "2025-04-05",
+   "grade": "U12",
+   "comp": "東尾張リーグ",
+   "opp": "シルフィード春日井",
+   "num": "1",
+   "videos": {
+    "first": "A0o_6KD_XGY",
+    "second": "oroiQyGcBgs"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-04-19|U12|東尾張リーグ|師勝|#2",
+   "tab": 2025,
+   "date": "2025-04-19",
+   "grade": "U12",
+   "comp": "東尾張リーグ",
+   "opp": "師勝",
+   "num": "2",
+   "videos": {
+    "first": "8TvCBM7vYbw",
+    "second": "oLMlfCV0z_U"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-04-19|U12|TM|師勝|#5",
+   "tab": 2025,
+   "date": "2025-04-19",
+   "grade": "U12",
+   "comp": "TM",
+   "opp": "師勝",
+   "num": "5",
+   "videos": {
+    "single": "SnbbDlNDn1Y"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-04-19|U12|TM|師勝|#6",
+   "tab": 2025,
+   "date": "2025-04-19",
+   "grade": "U12",
+   "comp": "TM",
+   "opp": "師勝",
+   "num": "6",
+   "videos": {
+    "single": "94DVkAzmBVs"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-04-19|U12|TM|師勝|#7",
+   "tab": 2025,
+   "date": "2025-04-19",
+   "grade": "U12",
+   "comp": "TM",
+   "opp": "師勝",
+   "num": "7",
+   "videos": {
+    "single": "RxvW8zHfbqo"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-04-19|U12|TM|師勝|#8",
+   "tab": 2025,
+   "date": "2025-04-19",
+   "grade": "U12",
+   "comp": "TM",
+   "opp": "師勝",
+   "num": "8",
+   "videos": {
+    "pk": "o43HVWD5MRk"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-04-20|U12|フジパンカップ|日進|#1",
+   "tab": 2025,
+   "date": "2025-04-20",
+   "grade": "U12",
+   "comp": "フジパンカップ",
+   "opp": "日進",
+   "num": "1",
+   "videos": {
+    "first": "uZZhU4wtzuY",
+    "second": "p8gv_wj2C3c"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-04-20|U12|フジパンカップ|アクア春日井B|#2",
+   "tab": 2025,
+   "date": "2025-04-20",
+   "grade": "U12",
+   "comp": "フジパンカップ",
+   "opp": "アクア春日井B",
+   "num": "2",
+   "videos": {
+    "first": "Pjr9aJ3zE2I",
+    "second": "rinXkyqiHkw"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-05-10|U12|東尾張リーグ|神領B|#3",
+   "tab": 2025,
+   "date": "2025-05-10",
+   "grade": "U12",
+   "comp": "東尾張リーグ",
+   "opp": "神領B",
+   "num": "3",
+   "videos": {
+    "first": "LfrPGhBT-ME",
+    "second": "ejGeCaixF50"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-05-10|U12|東尾張リーグ|西枇|#4",
+   "tab": 2025,
+   "date": "2025-05-10",
+   "grade": "U12",
+   "comp": "東尾張リーグ",
+   "opp": "西枇",
+   "num": "4",
+   "videos": {
+    "first": "Ind_tfwA6eA",
+    "second": "6igdUp4SyVU"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-06-07|U12|TM|トライル|#9",
+   "tab": 2025,
+   "date": "2025-06-07",
+   "grade": "U12",
+   "comp": "TM",
+   "opp": "トライル",
+   "num": "9",
+   "videos": {
+    "single": "WYTfFw1__eY"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-06-07|U12|TM|トライル|#10",
+   "tab": 2025,
+   "date": "2025-06-07",
+   "grade": "U12",
+   "comp": "TM",
+   "opp": "トライル",
+   "num": "10",
+   "videos": {
+    "single": "tzW25mvcT3U"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-06-07|U12|TM|トライル|#11",
+   "tab": 2025,
+   "date": "2025-06-07",
+   "grade": "U12",
+   "comp": "TM",
+   "opp": "トライル",
+   "num": "11",
+   "videos": {
+    "single": "Q6PiIA6rplk"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-06-07|U12|TM|トライル|#12",
+   "tab": 2025,
+   "date": "2025-06-07",
+   "grade": "U12",
+   "comp": "TM",
+   "opp": "トライル",
+   "num": "12",
+   "videos": {
+    "single": "5nP6QlKuDWM"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-06-07|U12|TM|トライル|#13",
+   "tab": 2025,
+   "date": "2025-06-07",
+   "grade": "U12",
+   "comp": "TM",
+   "opp": "トライル",
+   "num": "13",
+   "videos": {
+    "single": "bWJbS0i6VLc"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-06-07|U12|TM|トライル|#14",
+   "tab": 2025,
+   "date": "2025-06-07",
+   "grade": "U12",
+   "comp": "TM",
+   "opp": "トライル",
+   "num": "14",
+   "videos": {
+    "single": "pB_w81Ky6Gw"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-06-14|U12|東尾張リーグ|瀬戸NFC|#5",
+   "tab": 2025,
+   "date": "2025-06-14",
+   "grade": "U12",
+   "comp": "東尾張リーグ",
+   "opp": "瀬戸NFC",
+   "num": "5",
+   "videos": {
+    "first": "w910oHqZxcs",
+    "second": "2qeTv6-k_Oo"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-06-21|U12|東尾張リーグ|TIGREY|#6",
+   "tab": 2025,
+   "date": "2025-06-21",
+   "grade": "U12",
+   "comp": "東尾張リーグ",
+   "opp": "TIGREY",
+   "num": "6",
+   "videos": {
+    "first": "xR5Kz5I90Hk",
+    "second": "8QpmorR-COQ"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-06-21|U12|TM|瀬戸NFC|#15",
+   "tab": 2025,
+   "date": "2025-06-21",
+   "grade": "U12",
+   "comp": "TM",
+   "opp": "瀬戸NFC",
+   "num": "15",
+   "videos": {
+    "single": "hcZ2uuCd6L4"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-06-21|U12|TM|瀬戸NFC|#16",
+   "tab": 2025,
+   "date": "2025-06-21",
+   "grade": "U12",
+   "comp": "TM",
+   "opp": "瀬戸NFC",
+   "num": "16",
+   "videos": {
+    "single": "y6OOjzH3RT8"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-06-28|U12|TM|ブレイブ|#17",
+   "tab": 2025,
+   "date": "2025-06-28",
+   "grade": "U12",
+   "comp": "TM",
+   "opp": "ブレイブ",
+   "num": "17",
+   "videos": {
+    "first": "UqCX_4KJZlo"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-06-28|U12|TM|ブレイブ|#18",
+   "tab": 2025,
+   "date": "2025-06-28",
+   "grade": "U12",
+   "comp": "TM",
+   "opp": "ブレイブ",
+   "num": "18",
+   "videos": {
+    "second": "exZjXmaBs1Y"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-06-29|U12|東尾張リーグ昇格戦|プレジールB|#7",
+   "tab": 2025,
+   "date": "2025-06-29",
+   "grade": "U12",
+   "comp": "東尾張リーグ 昇格戦",
+   "opp": "プレジールB",
+   "num": "7",
+   "videos": {
+    "first": "EhxKrn9NF6o",
+    "second": "pMtUXFOPS8k",
+    "pk": "bwfepdGrI4I"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-06-29|U12|TM|プレジールB|#21",
+   "tab": 2025,
+   "date": "2025-06-29",
+   "grade": "U12",
+   "comp": "TM",
+   "opp": "プレジールB",
+   "num": "21",
+   "videos": {
+    "single": "epuExdsJg6Y"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-06-29|U12|TM|プレジールB|#22",
+   "tab": 2025,
+   "date": "2025-06-29",
+   "grade": "U12",
+   "comp": "TM",
+   "opp": "プレジールB",
+   "num": "22",
+   "videos": {
+    "single": "epwcQSq6i80"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-06-29|U12|TM|プレジールB|#23",
+   "tab": 2025,
+   "date": "2025-06-29",
+   "grade": "U12",
+   "comp": "TM",
+   "opp": "プレジールB",
+   "num": "23",
+   "videos": {
+    "single": "bg8PxNJ2feM"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-07-06|U12|若シャチリーグ|アジマ|#3",
+   "tab": 2025,
+   "date": "2025-07-06",
+   "grade": "U12",
+   "comp": "若シャチリーグ",
+   "opp": "アジマ",
+   "num": "3",
+   "videos": {
+    "first": "SMmcqJ8vGHc",
+    "second": "Lfqt8q4MSJc"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-07-06|U12|若シャチリーグ|豊山|#4",
+   "tab": 2025,
+   "date": "2025-07-06",
+   "grade": "U12",
+   "comp": "若シャチリーグ",
+   "opp": "豊山",
+   "num": "4",
+   "videos": {
+    "first": "Rl1R4mh4Xbk",
+    "second": "Rs2osbyPhLg"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-07-26|U12|若シャチリーグ|美和|#5",
+   "tab": 2025,
+   "date": "2025-07-26",
+   "grade": "U12",
+   "comp": "若シャチリーグ",
+   "opp": "美和",
+   "num": "5",
+   "videos": {
+    "first": "tvegyx_6q_w",
+    "second": "ABGlWWQhMzg"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-07-26|U12|若シャチリーグ|西春|#6",
+   "tab": 2025,
+   "date": "2025-07-26",
+   "grade": "U12",
+   "comp": "若シャチリーグ",
+   "opp": "西春",
+   "num": "6",
+   "videos": {
+    "first": "GMEQQyRc40E",
+    "second": "LwhfoOeAhqQ"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-08-09|U12|若シャチリーグ|師勝|#7",
+   "tab": 2025,
+   "date": "2025-08-09",
+   "grade": "U12",
+   "comp": "若シャチリーグ",
+   "opp": "師勝",
+   "num": "7",
+   "videos": {
+    "first": "ren8KOGi-hk",
+    "second": "FqRynJoxPHg"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-08-09|U12|TM|師勝|#24",
+   "tab": 2025,
+   "date": "2025-08-09",
+   "grade": "U12",
+   "comp": "TM",
+   "opp": "師勝",
+   "num": "24",
+   "videos": {
+    "single": "8FnlIgzpdg4"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-08-09|U12|TM|師勝|#25",
+   "tab": 2025,
+   "date": "2025-08-09",
+   "grade": "U12",
+   "comp": "TM",
+   "opp": "師勝",
+   "num": "25",
+   "videos": {
+    "single": "zGNO1uejKzU"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-08-09|U12|TM|師勝|#26",
+   "tab": 2025,
+   "date": "2025-08-09",
+   "grade": "U12",
+   "comp": "TM",
+   "opp": "師勝",
+   "num": "26",
+   "videos": {
+    "single": "kehaKCHlNkQ"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-08-09|U12|TM|師勝|#27",
+   "tab": 2025,
+   "date": "2025-08-09",
+   "grade": "U12",
+   "comp": "TM",
+   "opp": "師勝",
+   "num": "27",
+   "videos": {
+    "single": "sCw7GRA1PlY"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-08-23|U12|デポ杯予選|名古屋FCレディース|#1",
+   "tab": 2025,
+   "date": "2025-08-23",
+   "grade": "U12",
+   "comp": "デポ杯 予選",
+   "opp": "名古屋FCレディース",
+   "num": "1",
+   "videos": {
+    "first": "rdwFYmNK4eQ",
+    "second": "OLc0pj87z98"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-08-23|U12|デポ杯予選|光城11FC|#2",
+   "tab": 2025,
+   "date": "2025-08-23",
+   "grade": "U12",
+   "comp": "デポ杯 予選",
+   "opp": "光城11FC",
+   "num": "2",
+   "videos": {
+    "first": "f6ls05Gk7to",
+    "second": "MpicI682nr4"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-08-23|U12|デポ杯予選|西枇|#3",
+   "tab": 2025,
+   "date": "2025-08-23",
+   "grade": "U12",
+   "comp": "デポ杯 予選",
+   "opp": "西枇",
+   "num": "3",
+   "videos": {
+    "first": "7X2p6oR9VNc",
+    "second": "GNWAsXpubpQ"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-08-24|U12|デポ杯3位ブロック|名古屋FC|#4",
+   "tab": 2025,
+   "date": "2025-08-24",
+   "grade": "U12",
+   "comp": "デポ杯 3位ブロック",
+   "opp": "名古屋FC",
+   "num": "4",
+   "videos": {
+    "first": "2Nm0Jkw_Xeg",
+    "second": "NncBUlVbmpA"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-08-24|U12|デポ杯3位ブロック|熱田SC|#5",
+   "tab": 2025,
+   "date": "2025-08-24",
+   "grade": "U12",
+   "comp": "デポ杯 3位ブロック",
+   "opp": "熱田SC",
+   "num": "5",
+   "videos": {
+    "first": "vq0swPAUu2M",
+    "second": "69_EM33VIoc"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-08-24|U12|TM|名古屋FCレディース|#28",
+   "tab": 2025,
+   "date": "2025-08-24",
+   "grade": "U12",
+   "comp": "TM",
+   "opp": "名古屋FCレディース",
+   "num": "28",
+   "videos": {
+    "single": "Gl2mCUAr3i4"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-08-24|U12|TM|名古屋FCレディース|#29",
+   "tab": 2025,
+   "date": "2025-08-24",
+   "grade": "U12",
+   "comp": "TM",
+   "opp": "名古屋FCレディース",
+   "num": "29",
+   "videos": {
+    "single": "2E3zBgnJWcI"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-08-30|U12|TM|神領|#28",
+   "tab": 2025,
+   "date": "2025-08-30",
+   "grade": "U12",
+   "comp": "TM",
+   "opp": "神領",
+   "num": "28",
+   "videos": {
+    "single": "0m77lwzcveQ"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-08-30|U12|TM|神領|#29",
+   "tab": 2025,
+   "date": "2025-08-30",
+   "grade": "U12",
+   "comp": "TM",
+   "opp": "神領",
+   "num": "29",
+   "videos": {
+    "single": "t4X-3gpB5FI"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-08-30|U12|TM|神領|#30",
+   "tab": 2025,
+   "date": "2025-08-30",
+   "grade": "U12",
+   "comp": "TM",
+   "opp": "神領",
+   "num": "30",
+   "videos": {
+    "single": "0DjTe1W0WcU"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-08-30|U12|TM|神領|#31",
+   "tab": 2025,
+   "date": "2025-08-30",
+   "grade": "U12",
+   "comp": "TM",
+   "opp": "神領",
+   "num": "31",
+   "videos": {
+    "single": "VTlCBy47Nds"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-08-30|U12|TM|神領|#32",
+   "tab": 2025,
+   "date": "2025-08-30",
+   "grade": "U12",
+   "comp": "TM",
+   "opp": "神領",
+   "num": "32",
+   "videos": {
+    "single": "iPYs4wRBr0U"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-08-30|U12|TM|神領|#33",
+   "tab": 2025,
+   "date": "2025-08-30",
+   "grade": "U12",
+   "comp": "TM",
+   "opp": "神領",
+   "num": "33",
+   "videos": {
+    "single": "AHXb31cTnPE"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-08-30|U12|TM|神領|#35",
+   "tab": 2025,
+   "date": "2025-08-30",
+   "grade": "U12",
+   "comp": "TM",
+   "opp": "神領",
+   "num": "35",
+   "videos": {
+    "single": "dfXsvjXqMGg"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-08-30|U12|TM|神領|#36",
+   "tab": 2025,
+   "date": "2025-08-30",
+   "grade": "U12",
+   "comp": "TM",
+   "opp": "神領",
+   "num": "36",
+   "videos": {
+    "single": "Y4WWn4e5N7o"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-09-21|U12|全日予選|ブレイブ|#1",
+   "tab": 2025,
+   "date": "2025-09-21",
+   "grade": "U12",
+   "comp": "全日 予選",
+   "opp": "ブレイブ",
+   "num": "1",
+   "videos": {
+    "first": "3cJiIaDlBkw",
+    "second": "puAkM24FYLY"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-09-21|U12|TM|TIGREY|#37",
+   "tab": 2025,
+   "date": "2025-09-21",
+   "grade": "U12",
+   "comp": "TM",
+   "opp": "TIGREY",
+   "num": "37",
+   "videos": {
+    "first": "6ze1TtGCsLo"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-09-21|U12|TM|TIGREY|#38",
+   "tab": 2025,
+   "date": "2025-09-21",
+   "grade": "U12",
+   "comp": "TM",
+   "opp": "TIGREY",
+   "num": "38",
+   "videos": {
+    "second": "z4hiLXEPUe4"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-10-04|U12|東尾張リーグ|ひかりB|#8",
+   "tab": 2025,
+   "date": "2025-10-04",
+   "grade": "U12",
+   "comp": "東尾張リーグ",
+   "opp": "ひかりB",
+   "num": "8",
+   "videos": {
+    "first": "ViUJFnlkwc8",
+    "second": "2OaH2szof6E"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-10-04|U12|東尾張リーグ|豊山|#9",
+   "tab": 2025,
+   "date": "2025-10-04",
+   "grade": "U12",
+   "comp": "東尾張リーグ",
+   "opp": "豊山",
+   "num": "9",
+   "videos": {
+    "first": "xsfg_juVbco",
+    "second": "LaQvT3C79zU"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-10-05|U12|小牧市市民大会予選|三ツ渕|#1",
+   "tab": 2025,
+   "date": "2025-10-05",
+   "grade": "U12",
+   "comp": "小牧市市民大会 予選",
+   "opp": "三ツ渕",
+   "num": "1",
+   "videos": {
+    "first": "33l6w4IJ9h8",
+    "second": "wpaUdU1tfX4"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-10-05|U12|小牧市市民大会予選|レビンB|#3",
+   "tab": 2025,
+   "date": "2025-10-05",
+   "grade": "U12",
+   "comp": "小牧市市民大会 予選",
+   "opp": "レビンB",
+   "num": "3",
+   "videos": {
+    "first": "dIPkgdhfak4",
+    "second": "UV1jeROXhzw"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-10-05|U12|小牧市市民大会予選|小牧南B|#4",
+   "tab": 2025,
+   "date": "2025-10-05",
+   "grade": "U12",
+   "comp": "小牧市市民大会 予選",
+   "opp": "小牧南B",
+   "num": "4",
+   "videos": {
+    "first": "KN26YuSLMDU",
+    "second": "LhBxR0xiYhQ"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-10-19|U12|全日代表決定戦|アクロス|#2",
+   "tab": 2025,
+   "date": "2025-10-19",
+   "grade": "U12",
+   "comp": "全日 代表決定戦",
+   "opp": "アクロス",
+   "num": "2",
+   "videos": {
+    "first": "eGg2dikNhQ4",
+    "second": "vg857YXMxw8"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-11-02|U12|小牧市市民大会決勝|米野A|#5",
+   "tab": 2025,
+   "date": "2025-11-02",
+   "grade": "U12",
+   "comp": "小牧市市民大会 決勝",
+   "opp": "米野A",
+   "num": "5",
+   "videos": {
+    "first": "EpitWi6QsyA",
+    "second": "rL0MEmLe-D0",
+    "single": "A301yGT37_A",
+    "pk": "sMGdJZUnF88"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-11-08|U12|コロナワールドカップ|愛知日進|#1",
+   "tab": 2025,
+   "date": "2025-11-08",
+   "grade": "U12",
+   "comp": "コロナワールドカップ",
+   "opp": "愛知日進",
+   "num": "1",
+   "videos": {
+    "first": "w6i5dvj1UAs",
+    "second": "5N7jr2dYygI"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-11-08|U12|コロナワールドカップ|小牧南|#2",
+   "tab": 2025,
+   "date": "2025-11-08",
+   "grade": "U12",
+   "comp": "コロナワールドカップ",
+   "opp": "小牧南",
+   "num": "2",
+   "videos": {
+    "first": "9OLRZ5rQl3w",
+    "second": "eInFwpN_Pro"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-11-16|U12|若シャチリーグ|西枇|#8",
+   "tab": 2025,
+   "date": "2025-11-16",
+   "grade": "U12",
+   "comp": "若シャチリーグ",
+   "opp": "西枇",
+   "num": "8",
+   "videos": {
+    "first": "L7GBHQJJnGk",
+    "second": "bGp-wGiF3TQ"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-11-16|U12|若シャチリーグ|清州|#9",
+   "tab": 2025,
+   "date": "2025-11-16",
+   "grade": "U12",
+   "comp": "若シャチリーグ",
+   "opp": "清州",
+   "num": "9",
+   "videos": {
+    "first": "ptozIHamlQk",
+    "second": "3yTKp_c4XO4"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-11-16|U12|若シャチリーグ|岩倉フォルテ|#10",
+   "tab": 2025,
+   "date": "2025-11-16",
+   "grade": "U12",
+   "comp": "若シャチリーグ",
+   "opp": "岩倉フォルテ",
+   "num": "10",
+   "videos": {
+    "first": "rIn3km-KqZE",
+    "second": "NCwi9ZSBIgE"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-11-22|U12|東尾張リーグ|尾張旭|#10",
+   "tab": 2025,
+   "date": "2025-11-22",
+   "grade": "U12",
+   "comp": "東尾張リーグ",
+   "opp": "尾張旭",
+   "num": "10",
+   "videos": {
+    "first": "arxPc2M0iJ8",
+    "second": "yOSjKwdII3c"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-11-22|U12|東尾張リーグ|東郷B|#11",
+   "tab": 2025,
+   "date": "2025-11-22",
+   "grade": "U12",
+   "comp": "東尾張リーグ",
+   "opp": "東郷B",
+   "num": "11",
+   "videos": {
+    "first": "_bvT4IYQSnQ",
+    "second": "8JDAwJNJH18"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-12-06|U12|小牧招待予選|扶桑|#1",
+   "tab": 2025,
+   "date": "2025-12-06",
+   "grade": "U12",
+   "comp": "小牧招待 予選",
+   "opp": "扶桑",
+   "num": "1",
+   "videos": {
+    "first": "npGfN59ffEw",
+    "second": "sw-i9oGUlH8"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-12-06|U12|小牧招待予選|ダンディゾン|#2",
+   "tab": 2025,
+   "date": "2025-12-06",
+   "grade": "U12",
+   "comp": "小牧招待 予選",
+   "opp": "ダンディゾン",
+   "num": "2",
+   "videos": {
+    "first": "Ygl-jnV1d9s",
+    "second": "zp6BUupADT8"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-12-06|U12|小牧招待予選|エスティーロ高山|#3",
+   "tab": 2025,
+   "date": "2025-12-06",
+   "grade": "U12",
+   "comp": "小牧招待 予選",
+   "opp": "エスティーロ高山",
+   "num": "3",
+   "videos": {
+    "first": "IUYtaqI7otw",
+    "second": "jMgnGfpxkVE"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-12-07|U12|小牧招待決勝|シリウス|#4",
+   "tab": 2025,
+   "date": "2025-12-07",
+   "grade": "U12",
+   "comp": "小牧招待 決勝",
+   "opp": "シリウス",
+   "num": "4",
+   "videos": {
+    "first": "KlyMRCN-BKk",
+    "second": "Kv1OEbmoxW4"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-12-07|U12|小牧招待決勝|下津|#5",
+   "tab": 2025,
+   "date": "2025-12-07",
+   "grade": "U12",
+   "comp": "小牧招待 決勝",
+   "opp": "下津",
+   "num": "5",
+   "videos": {
+    "first": "vCwZNf4qzEE",
+    "second": "9qn7NJKoDQk"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-12-07|U12|小牧招待決勝|小牧南|#6",
+   "tab": 2025,
+   "date": "2025-12-07",
+   "grade": "U12",
+   "comp": "小牧招待 決勝",
+   "opp": "小牧南",
+   "num": "6",
+   "videos": {
+    "first": "Ele7v6qSyY0",
+    "second": "jkgOJ61F4Yw"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-12-21|U12|東尾張リーグ|長久手RED|#12",
+   "tab": 2025,
+   "date": "2025-12-21",
+   "grade": "U12",
+   "comp": "東尾張リーグ",
+   "opp": "長久手RED",
+   "num": "12",
+   "videos": {
+    "first": "97tk5924OFM",
+    "second": "2OSqvFsjAF4"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2025-12-21|U12|東尾張リーグ|上条|#13",
+   "tab": 2025,
+   "date": "2025-12-21",
+   "grade": "U12",
+   "comp": "東尾張リーグ",
+   "opp": "上条",
+   "num": "13",
+   "videos": {
+    "first": "2SoPANxgEzM",
+    "second": "P7pueBWZqn4"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2026-01-10|U12|東尾張リーグ|FORZA|#15",
+   "tab": 2025,
+   "date": "2026-01-10",
+   "grade": "U12",
+   "comp": "東尾張リーグ",
+   "opp": "FORZA",
+   "num": "15",
+   "videos": {
+    "first": "3OzCjXGSL3Y",
+    "second": "-2IPixEoItY"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2026-01-11|U12|コロナワールドカップ|アクア春日井B|#3",
+   "tab": 2025,
+   "date": "2026-01-11",
+   "grade": "U12",
+   "comp": "コロナワールドカップ",
+   "opp": "アクア春日井B",
+   "num": "3",
+   "videos": {
+    "first": "xL6ibcWYw6E",
+    "second": "ZC3qpnEMbYI"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2026-01-11|U12|コロナワールドカップ|西春B|#4",
+   "tab": 2025,
+   "date": "2026-01-11",
+   "grade": "U12",
+   "comp": "コロナワールドカップ",
+   "opp": "西春B",
+   "num": "4",
+   "videos": {
+    "first": "F1JKWd6raww",
+    "second": "-uGuQXbS1Ik"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2026-01-24|U12|アジマカップ予選|豊山|#1",
+   "tab": 2025,
+   "date": "2026-01-24",
+   "grade": "U12",
+   "comp": "アジマカップ 予選",
+   "opp": "豊山",
+   "num": "1",
+   "videos": {
+    "first": "2WKe4TkaTL0",
+    "second": "UYAcoWgg8uA"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2026-01-24|U12|TM|清州|#39",
+   "tab": 2025,
+   "date": "2026-01-24",
+   "grade": "U12",
+   "comp": "TM",
+   "opp": "清州",
+   "num": "39",
+   "videos": {
+    "first": "JqOffzKOCfI"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  },
+  {
+   "key": "2025|2026-01-24|U12|TM|清州|#40",
+   "tab": 2025,
+   "date": "2026-01-24",
+   "grade": "U12",
+   "comp": "TM",
+   "opp": "清州",
+   "num": "40",
+   "videos": {
+    "second": "hB6EtXf6FNY"
+   },
+   "source": {
+    "via": "yt-dlp-playlist-inventory"
+   },
+   "match": {
+    "method": "date+grade+opp+comp+seg",
+    "confidence": "auto",
+    "verified": false
+   }
+  }
+ ],
+ "unmatched_videos": [
+  {
+   "title": "2026 03 08 プレジールCUP（U12）3位T 51前半 GRANZ VS プレジール章南 新城総合公園陸上競技場 Rev0 Hidaka",
+   "video_id": "3oqkUDP1nGE",
+   "playlist_id": "PLxDo-sIaCNdYjGFRJrjva4-HDgAz_6ZrO"
+  },
+  {
+   "title": "2026 03 08 プレジールCUP（U12）3位T 52後半 GRANZ VS プレジール章南 新城総合公園陸上競技場 Rev0 Hidaka",
+   "video_id": "RsNUQRV58E0",
+   "playlist_id": "PLxDo-sIaCNdYjGFRJrjva4-HDgAz_6ZrO"
+  },
+  {
+   "title": "2026 03 08 プレジールCUP（U12）3位T 41前半 GRANZ VS 清洲JFC 新城総合公園陸上競技場 Rev0 Hidaka",
+   "video_id": "_5_gn5lgPCU",
+   "playlist_id": "PLxDo-sIaCNdYjGFRJrjva4-HDgAz_6ZrO"
+  },
+  {
+   "title": "2026 03 08 プレジールCUP（U12）3位T 42後半 GRANZ VS 清洲JFC 新城総合公園陸上競技場 Rev0 Hidaka",
+   "video_id": "gCcyDiA01mE",
+   "playlist_id": "PLxDo-sIaCNdYjGFRJrjva4-HDgAz_6ZrO"
+  },
+  {
+   "title": "2026 03 08 プレジールCUP（U12）3位T 43PK GRANZ VS 清洲JFC 新城総合公園陸上競技場 Rev0 Hidaka",
+   "video_id": "3G_qqukE3A8",
+   "playlist_id": "PLxDo-sIaCNdYjGFRJrjva4-HDgAz_6ZrO"
+  },
+  {
+   "title": "2026 03 08 プレジールCUP（U12）3位T 31前半 GRANZ VS 赤坂台JSC 新城総合公園陸上競技場 Rev0 Hidaka",
+   "video_id": "Ar8AmlKw8Xk",
+   "playlist_id": "PLxDo-sIaCNdYjGFRJrjva4-HDgAz_6ZrO"
+  },
+  {
+   "title": "2026 03 08 プレジールCUP（U12）3位T 32後半 GRANZ VS 赤坂台JSC 新城総合公園陸上競技場 Rev0 Hidaka",
+   "video_id": "Wf79DQE6L04",
+   "playlist_id": "PLxDo-sIaCNdYjGFRJrjva4-HDgAz_6ZrO"
+  },
+  {
+   "title": "2026 03 07 プレジールCUP（U12） 21前半 GRANZ VS 東海FC A 新城総合公園陸上競技場 Rev0 Shamoto",
+   "video_id": "jyCK3Cwsje8",
+   "playlist_id": "PLxDo-sIaCNdYjGFRJrjva4-HDgAz_6ZrO"
+  },
+  {
+   "title": "2026 03 07 プレジールCUP（U12） 22後半 GRANZ VS 東海FC A 新城総合公園陸上競技場 Rev0 Shamoto",
+   "video_id": "oV2GaMCZX70",
+   "playlist_id": "PLxDo-sIaCNdYjGFRJrjva4-HDgAz_6ZrO"
+  },
+  {
+   "title": "2026 03 07 TM（U12） 042 GRANZ VS FCナゴヤ 新城総合公園陸上競技場 Rev0 Shamoto",
+   "video_id": "GAKZYnsxbAU",
+   "playlist_id": "PLxDo-sIaCNdYjGFRJrjva4-HDgAz_6ZrO"
+  },
+  {
+   "title": "2026 03 07 TM（U12） 041 GRANZ VS FCナゴヤ 新城総合公園陸上競技場 Rev0 Shamoto",
+   "video_id": "H9WJB_ij1hE",
+   "playlist_id": "PLxDo-sIaCNdYjGFRJrjva4-HDgAz_6ZrO"
+  },
+  {
+   "title": "2026 03 07 プレジールCUP（U12） 11前半 GRANZ VS 尾張旭 新城総合公園陸上競技場 Rev0 Shamoto",
+   "video_id": "4vJWULMQhas",
+   "playlist_id": "PLxDo-sIaCNdYjGFRJrjva4-HDgAz_6ZrO"
+  },
+  {
+   "title": "2026 03 07 プレジールCUP（U12） 12後半 GRANZ VS 尾張旭 新城総合公園陸上競技場 Rev0 Shamoto",
+   "video_id": "_tg_tBX5Szs",
+   "playlist_id": "PLxDo-sIaCNdYjGFRJrjva4-HDgAz_6ZrO"
+  },
+  {
+   "title": "2026 02 22 協会長杯（U12） 31前半 GRANZ VS 米野 陶グランド Rev0",
+   "video_id": "nlZ8iQPDb8I",
+   "playlist_id": "PLxDo-sIaCNdYjGFRJrjva4-HDgAz_6ZrO"
+  },
+  {
+   "title": "2026 02 22 協会長杯（U12） 32後半 GRANZ VS 米野 陶グランド Rev0",
+   "video_id": "PgIGtStDOn8",
+   "playlist_id": "PLxDo-sIaCNdYjGFRJrjva4-HDgAz_6ZrO"
+  },
+  {
+   "title": "2026 02 22 協会長杯（U12） 21前半 GRANZ VS レビン 陶グランド Rev0",
+   "video_id": "AI8e59PWSd8",
+   "playlist_id": "PLxDo-sIaCNdYjGFRJrjva4-HDgAz_6ZrO"
+  },
+  {
+   "title": "2026 02 22 協会長杯（U12） 22後半 GRANZ VS レビン 陶グランド Rev0",
+   "video_id": "zqur1k76jTI",
+   "playlist_id": "PLxDo-sIaCNdYjGFRJrjva4-HDgAz_6ZrO"
+  },
+  {
+   "title": "2026 02 22 協会長杯（U12） 11前半 GRANZ VS 小木 陶グランド Rev0",
+   "video_id": "zyuPntsP2Uw",
+   "playlist_id": "PLxDo-sIaCNdYjGFRJrjva4-HDgAz_6ZrO"
+  },
+  {
+   "title": "2026 02 22 協会長杯（U12） 12後半 GRANZ VS 小木 陶グランド Rev0",
+   "video_id": "9v3uH07WirI",
+   "playlist_id": "PLxDo-sIaCNdYjGFRJrjva4-HDgAz_6ZrO"
+  },
+  {
+   "title": "2025 01 10 東尾張リーグ（U12） 141前半 GRANZ VS 西枇 古城小学校 Rev0 Shamoto",
+   "video_id": "WY5QzSHOQ9A",
+   "playlist_id": "PLxDo-sIaCNdYjGFRJrjva4-HDgAz_6ZrO"
+  },
+  {
+   "title": "2025 01 10 東尾張リーグ（U12） 142後半 GRANZ VS 西枇 古城小学校 Rev0 Shamoto",
+   "video_id": "60tUKD0y4X4",
+   "playlist_id": "PLxDo-sIaCNdYjGFRJrjva4-HDgAz_6ZrO"
+  },
+  {
+   "title": "2025 09 07 東尾張リーグ（U12） 61前半 GRANZ VS 名古屋EAST 桃ケ丘小学校 Rev0 Usui",
+   "video_id": "Ys_3bfx0ZZ0",
+   "playlist_id": "PLxDo-sIaCNdYjGFRJrjva4-HDgAz_6ZrO"
+  },
+  {
+   "title": "2025 09 07 東尾張リーグ（U12） 62後半 GRANZ VS 名古屋EAST 桃ケ丘小学校 Rev0 Usui",
+   "video_id": "25hmRDHxU_w",
+   "playlist_id": "PLxDo-sIaCNdYjGFRJrjva4-HDgAz_6ZrO"
+  },
+  {
+   "title": "2025 09 07 東尾張リーグ（U12） 51前半 GRANZ VS TIGREY 桃ケ丘小学校 Rev0 Usui",
+   "video_id": "eaKSRQXszX8",
+   "playlist_id": "PLxDo-sIaCNdYjGFRJrjva4-HDgAz_6ZrO"
+  },
+  {
+   "title": "2025 09 07 東尾張リーグ（U12） 52後半 GRANZ VS TIGREY 桃ケ丘小学校 Rev0 Usui",
+   "video_id": "oHq-0DpN80Y",
+   "playlist_id": "PLxDo-sIaCNdYjGFRJrjva4-HDgAz_6ZrO"
+  },
+  {
+   "title": "2025 06 28 TM（U12） 020後半 GRANZ VS HikariFC B ひかりグランド Rev0",
+   "video_id": "dchatREBjuc",
+   "playlist_id": "PLxDo-sIaCNdYjGFRJrjva4-HDgAz_6ZrO"
+  },
+  {
+   "title": "2025 06 28 TM（U12） 019前半 GRANZ VS HikariFC B ひかりグランド Rev0",
+   "video_id": "k5vrDAiBGQ8",
+   "playlist_id": "PLxDo-sIaCNdYjGFRJrjva4-HDgAz_6ZrO"
+  },
+  {
+   "title": "2025 04 05 TM（U12） 004 GRANZ VS シルフィールド春日井 桃ケ丘小学校 Rev0",
+   "video_id": "bPExyIheVJY",
+   "playlist_id": "PLxDo-sIaCNdYjGFRJrjva4-HDgAz_6ZrO"
+  },
+  {
+   "title": "2025 04 05 TM（U12） 003 GRANZ VS シルフィールド春日井 桃ケ丘小学校 Rev0",
+   "video_id": "lCLLdkc_x2Y",
+   "playlist_id": "PLxDo-sIaCNdYjGFRJrjva4-HDgAz_6ZrO"
+  },
+  {
+   "title": "2025 04 05 TM（U12） 002 GRANZ VS シルフィールド春日井 桃ケ丘小学校 Rev0",
+   "video_id": "K-he3z9ppzY",
+   "playlist_id": "PLxDo-sIaCNdYjGFRJrjva4-HDgAz_6ZrO"
+  },
+  {
+   "title": "2025 04 05 TM（U12） 001 GRANZ VS シルフィールド春日井 桃ケ丘小学校 Rev0",
+   "video_id": "cdRGbtm_SK0",
+   "playlist_id": "PLxDo-sIaCNdYjGFRJrjva4-HDgAz_6ZrO"
+  },
+  {
+   "title": "2025 03 23 プレジールカップ（U11） 51前半 GRANZ VS 尾張旭FFC 新城総合公園 Rev0 Hidaka",
+   "video_id": "mT2qFmzT0xs",
+   "playlist_id": "PLxDo-sIaCNdZDE0L4BIsITDewoXqt24KP"
+  },
+  {
+   "title": "2025 03 23 プレジールカップ（U11） 52後半 GRANZ VS 尾張旭FFC 新城総合公園 Rev0 Hidaka",
+   "video_id": "lOJ17UNvJ6M",
+   "playlist_id": "PLxDo-sIaCNdZDE0L4BIsITDewoXqt24KP"
+  },
+  {
+   "title": "2025 03 23 プレジールカップ（U11） 41前半 GRANZ VS プレジール章南 新城総合公園 Rev0 Hidaka",
+   "video_id": "bfYqmyL54W8",
+   "playlist_id": "PLxDo-sIaCNdZDE0L4BIsITDewoXqt24KP"
+  },
+  {
+   "title": "2025 03 23 プレジールカップ（U11） 42後半 GRANZ VS プレジール章南 新城総合公園 Rev0 Hidaka",
+   "video_id": "jMKNdzNegFU",
+   "playlist_id": "PLxDo-sIaCNdZDE0L4BIsITDewoXqt24KP"
+  },
+  {
+   "title": "2025 03 23 プレジールカップ（U11） 31前半 GRANZ VS リトルJセレソン 新城総合公園 Rev0 Hidaka",
+   "video_id": "S6QkPivGKxA",
+   "playlist_id": "PLxDo-sIaCNdZDE0L4BIsITDewoXqt24KP"
+  },
+  {
+   "title": "2025 03 23 プレジールカップ（U11） 32後半 GRANZ VS リトルJセレソン 新城総合公園 Rev0 Hidaka",
+   "video_id": "F1uvdXGNYXk",
+   "playlist_id": "PLxDo-sIaCNdZDE0L4BIsITDewoXqt24KP"
+  },
+  {
+   "title": "2025 03 23 プレジールカップ（U11） 21前半 GRANZ VS 刈谷SS 新城総合公園 Rev0 Hidaka",
+   "video_id": "bKiSPl_-u50",
+   "playlist_id": "PLxDo-sIaCNdZDE0L4BIsITDewoXqt24KP"
+  },
+  {
+   "title": "2025 03 23 プレジールカップ（U11） 22後半 GRANZ VS 刈谷SS 新城総合公園 Rev0 Hidaka",
+   "video_id": "tyYOtzTzvxs",
+   "playlist_id": "PLxDo-sIaCNdZDE0L4BIsITDewoXqt24KP"
+  },
+  {
+   "title": "2025 03 23 プレジールカップ（U11） 11前半 GRANZ VS rabona一宮 新城総合公園 Rev0 Hidaka",
+   "video_id": "4EjXomLUSxk",
+   "playlist_id": "PLxDo-sIaCNdZDE0L4BIsITDewoXqt24KP"
+  },
+  {
+   "title": "2025 03 23 プレジールカップ（U11） 12後半 GRANZ VS rabona一宮 新城総合公園 Rev0 Hidaka",
+   "video_id": "z9yC_JWWEFM",
+   "playlist_id": "PLxDo-sIaCNdZDE0L4BIsITDewoXqt24KP"
+  },
+  {
+   "title": "2025 03 15 2024年度 卒団式 試合07 桃ケ丘小学校 Rev0",
+   "video_id": "lLT7l7rlESk",
+   "playlist_id": "PLxDo-sIaCNdZDE0L4BIsITDewoXqt24KP"
+  },
+  {
+   "title": "2025 03 15 2024年度 卒団式 試合06 桃ケ丘小学校 Rev0",
+   "video_id": "DNSdEYV94ag",
+   "playlist_id": "PLxDo-sIaCNdZDE0L4BIsITDewoXqt24KP"
+  },
+  {
+   "title": "2025 03 15 2024年度 卒団式 試合01 桃ケ丘小学校 Rev0",
+   "video_id": "IeuXg9obCtw",
+   "playlist_id": "PLxDo-sIaCNdZDE0L4BIsITDewoXqt24KP"
+  },
+  {
+   "title": "2025 02 16 東尾張リーグ（U11） 141前半 GRANZ VS 豊山 豊山小学校 Rev0 Hidaka",
+   "video_id": "H7e41VG9Fdc",
+   "playlist_id": "PLxDo-sIaCNdZDE0L4BIsITDewoXqt24KP"
+  },
+  {
+   "title": "2025 02 16 東尾張リーグ（U11） 142後半 GRANZ VS 豊山 豊山小学校 Rev0 Hidaka",
+   "video_id": "6m9utl2rzLM",
+   "playlist_id": "PLxDo-sIaCNdZDE0L4BIsITDewoXqt24KP"
+  },
+  {
+   "title": "2025 02 16 東尾張リーグ（U11） 131前半 GRANZ VS 篠木 豊山小学校 Rev0",
+   "video_id": "WBMB7a991Nc",
+   "playlist_id": "PLxDo-sIaCNdZDE0L4BIsITDewoXqt24KP"
+  },
+  {
+   "title": "2025 02 16 東尾張リーグ（U11） 132後半 GRANZ VS 篠木 豊山小学校 Rev0_Hidaka",
+   "video_id": "zjcvayUW1lI",
+   "playlist_id": "PLxDo-sIaCNdZDE0L4BIsITDewoXqt24KP"
+  },
+  {
+   "title": "2025 01 19 協会長杯（U12） 31前半 GRANZ B VS ブレイブB 陶グランド Rev0",
+   "video_id": "crln6RjMhtU",
+   "playlist_id": "PLxDo-sIaCNdZDE0L4BIsITDewoXqt24KP"
+  },
+  {
+   "title": "2025 01 19 協会長杯（U12） 32後半 GRANZ B VS ブレイブB 陶グランド Rev0",
+   "video_id": "JqociihAXmo",
+   "playlist_id": "PLxDo-sIaCNdZDE0L4BIsITDewoXqt24KP"
+  },
+  {
+   "title": "2025 01 19 協会長杯（U12） 11前半 GRANZ B VS 米野B 陶グランド Rev0",
+   "video_id": "b63_CjBCJZU",
+   "playlist_id": "PLxDo-sIaCNdZDE0L4BIsITDewoXqt24KP"
+  },
+  {
+   "title": "2025 01 19 協会長杯（U12） 12後半 GRANZ B VS 米野B 陶グランド Rev0",
+   "video_id": "fLFLYq-0edM",
+   "playlist_id": "PLxDo-sIaCNdZDE0L4BIsITDewoXqt24KP"
+  },
+  {
+   "title": "2025 11 11 若シャチリーグ（U11） 61前半 GRANZ VS 師勝 桃ケ丘小学校 Rev0",
+   "video_id": "8pd7dcW26aM",
+   "playlist_id": "PLxDo-sIaCNdZDE0L4BIsITDewoXqt24KP"
+  },
+  {
+   "title": "2025 11 11 若シャチリーグ（U11） 62後半 GRANZ VS 師勝 桃ケ丘小学校 Rev0",
+   "video_id": "5Qf1My6vovw",
+   "playlist_id": "PLxDo-sIaCNdZDE0L4BIsITDewoXqt24KP"
+  },
+  {
+   "title": "2024 12 28 春日井招待（トレセンU11） 41前半 小牧市A VS 小牧市B スポーレ春日井 Rev0",
+   "video_id": "edSH9peQh9k",
+   "playlist_id": "PLxDo-sIaCNdZDE0L4BIsITDewoXqt24KP"
+  },
+  {
+   "title": "2024 12 28 春日井招待（トレセンU11） 42後半 小牧市A VS 小牧市B スポーレ春日井 Rev0",
+   "video_id": "gifX_8ftzs0",
+   "playlist_id": "PLxDo-sIaCNdZDE0L4BIsITDewoXqt24KP"
+  },
+  {
+   "title": "2024 12 28 春日井招待（トレセンU11） 31前半 小牧市A VS 西尾市 スポーレ春日井 Rev0",
+   "video_id": "Ec3zOfTmt6o",
+   "playlist_id": "PLxDo-sIaCNdZDE0L4BIsITDewoXqt24KP"
+  },
+  {
+   "title": "2024 12 28 春日井招待（トレセンU11） 32後半 小牧市A VS 西尾市 スポーレ春日井 Rev0",
+   "video_id": "bFPlWOWR8WM",
+   "playlist_id": "PLxDo-sIaCNdZDE0L4BIsITDewoXqt24KP"
+  },
+  {
+   "title": "2024 12 28 春日井招待（トレセンU12） 21前半 小牧市A VS 豊橋市 スポーレ春日井 Rev0",
+   "video_id": "o5wNtTUnMdU",
+   "playlist_id": "PLxDo-sIaCNdZDE0L4BIsITDewoXqt24KP"
+  },
+  {
+   "title": "2024 12 28 春日井招待（トレセンU11） 22後半 小牧市A VS 豊橋市 スポーレ春日井 Rev0",
+   "video_id": "sPMBr8SeYrA",
+   "playlist_id": "PLxDo-sIaCNdZDE0L4BIsITDewoXqt24KP"
+  },
+  {
+   "title": "2024 12 28 春日井招待（トレセンU11） 11前半 小牧市A VS 尾張中部 スポーレ春日井 Rev0_Shamoto",
+   "video_id": "YtGeONq5NjU",
+   "playlist_id": "PLxDo-sIaCNdZDE0L4BIsITDewoXqt24KP"
+  },
+  {
+   "title": "2024 12 28 春日井招待（トレセンU11） 12後半 小牧市A VS 尾張中部 スポーレ春日井 Rev0",
+   "video_id": "F01_5Y7fjeo",
+   "playlist_id": "PLxDo-sIaCNdZDE0L4BIsITDewoXqt24KP"
+  },
+  {
+   "title": "2024 12 21 TM（U11） 017 GRANZ VS 名古屋SS 尾張旭南グランド Rev0 Hidaka",
+   "video_id": "fbGD8i3NRxk",
+   "playlist_id": "PLxDo-sIaCNdZDE0L4BIsITDewoXqt24KP"
+  },
+  {
+   "title": "2024 12 21 TM（U11） 016 GRANZ VS 名古屋SS 尾張旭南グランド Rev0 Hidaka",
+   "video_id": "VUJ0fjcysQU",
+   "playlist_id": "PLxDo-sIaCNdZDE0L4BIsITDewoXqt24KP"
+  },
+  {
+   "title": "2024 09 14 TM（U11） 014 GRANZ U11 VS GRANZ OB 桃ケ丘小学校 Rev0",
+   "video_id": "wosapZnMnr8",
+   "playlist_id": "PLxDo-sIaCNdZDE0L4BIsITDewoXqt24KP"
+  },
+  {
+   "title": "2024 07 06 東尾張リーグ（U11） 41前半 GRANZ VS シルフィールド春日井 桃ケ丘小学校 Rev0",
+   "video_id": "Un7wYlKnYSU",
+   "playlist_id": "PLxDo-sIaCNdZDE0L4BIsITDewoXqt24KP"
+  },
+  {
+   "title": "2024 07 06 東尾張リーグ（U11） 42後半 GRANZ VS シルフィールド春日井 桃ケ丘小学校 Rev0",
+   "video_id": "J4YrBqijUuU",
+   "playlist_id": "PLxDo-sIaCNdZDE0L4BIsITDewoXqt24KP"
+  },
+  {
+   "title": "2024 04 28 TM（U11） 006 GRANZ VS ぐらんつ 桃ケ丘小学校 Rev0",
+   "video_id": "Mcv6XFuF_Mc",
+   "playlist_id": "PLxDo-sIaCNdZDE0L4BIsITDewoXqt24KP"
+  },
+  {
+   "title": "2024 04 28 TM（U11） 005 GRANZ VS 尾張んつ 桃ケ丘小学校 Rev0",
+   "video_id": "EqJe3JAbFk0",
+   "playlist_id": "PLxDo-sIaCNdZDE0L4BIsITDewoXqt24KP"
+  },
+  {
+   "title": "2024 03 16 東春信用金庫杯（U10） 51前半 GRANZ VS 岩倉北部 パークアリーナ小牧 Rev0",
+   "video_id": "7vELAv5Wiis",
+   "playlist_id": "PLxDo-sIaCNdbYhKjickAVJJ1Jb7gSaZUw"
+  },
+  {
+   "title": "2024 03 16 東春信用金庫杯（U10） 52後半 GRANZ VS 岩倉北部 パークアリーナ小牧 Rev0",
+   "video_id": "v6xDkZ6MXWw",
+   "playlist_id": "PLxDo-sIaCNdbYhKjickAVJJ1Jb7gSaZUw"
+  },
+  {
+   "title": "2024 03 16 東春信用金庫杯（U10） 41前半 GRANZ VS 米野 パークアリーナ小牧 Rev0",
+   "video_id": "Q7n9Lw2EPao",
+   "playlist_id": "PLxDo-sIaCNdbYhKjickAVJJ1Jb7gSaZUw"
+  },
+  {
+   "title": "2024 03 16 東春信用金庫杯（U10） 42後半 GRANZ VS 米野 パークアリーナ小牧 Rev0",
+   "video_id": "zbopwGSPX8k",
+   "playlist_id": "PLxDo-sIaCNdbYhKjickAVJJ1Jb7gSaZUw"
+  },
+  {
+   "title": "2024 03 16 東春信用金庫杯（U10） 31前半 GRANZ VS 藤東ニュータウン パークアリーナ小牧 Rev0",
+   "video_id": "mm3WudeAma8",
+   "playlist_id": "PLxDo-sIaCNdbYhKjickAVJJ1Jb7gSaZUw"
+  },
+  {
+   "title": "2024 03 16 東春信用金庫杯（U10） 32後半 GRANZ VS 藤東ニュータウン パークアリーナ小牧 Rev0",
+   "video_id": "lVie1VuxICQ",
+   "playlist_id": "PLxDo-sIaCNdbYhKjickAVJJ1Jb7gSaZUw"
+  },
+  {
+   "title": "2023 10 08 4v4 U10 全国大会予選ラウンド 04 SR5 VS Blue SP日進 Rev0 Shamoto",
+   "video_id": "j6UR_DAwGes",
+   "playlist_id": "PLxDo-sIaCNdbYhKjickAVJJ1Jb7gSaZUw"
+  },
+  {
+   "title": "2023 10 08 4v4 U10 全国大会予選ラウンド 03 SR5 VS Pink SP日進 Rev0 Shamoto",
+   "video_id": "fXbfe4mZgQM",
+   "playlist_id": "PLxDo-sIaCNdbYhKjickAVJJ1Jb7gSaZUw"
+  },
+  {
+   "title": "2023 10 08 4v4 U10 全国大会予選ラウンド 02 SR5 VS Blue SP日進 Rev0 Shamoto",
+   "video_id": "_puBiVDa28o",
+   "playlist_id": "PLxDo-sIaCNdbYhKjickAVJJ1Jb7gSaZUw"
+  },
+  {
+   "title": "2023 10 08 4v4 U10 全国大会予選ラウンド 01 SR5 VS Yellow SP日進 Rev0 Shamoto",
+   "video_id": "r9P_kowpZE0",
+   "playlist_id": "PLxDo-sIaCNdbYhKjickAVJJ1Jb7gSaZUw"
+  },
+  {
+   "title": "2023 10 28 若シャチリーグ（U10） 071前半 GRANZ VS アジマ アジマ河川敷グランド Rev0 Shamoto",
+   "video_id": "V4_UGxxM33E",
+   "playlist_id": "PLxDo-sIaCNdbYhKjickAVJJ1Jb7gSaZUw"
+  },
+  {
+   "title": "2023 10 28 若シャチリーグ（U10） 072後半 GRANZ VS アジマ アジマ河川敷グランド Rev0 Shamoto",
+   "video_id": "P1Rdj0nt5OM",
+   "playlist_id": "PLxDo-sIaCNdbYhKjickAVJJ1Jb7gSaZUw"
+  },
+  {
+   "title": "2023 10 28 若シャチリーグ（U10） 061前半 GRANZ VS 西枇 アジマ河川敷グランド Rev0 Shamoto",
+   "video_id": "AlbhmCrBWtI",
+   "playlist_id": "PLxDo-sIaCNdbYhKjickAVJJ1Jb7gSaZUw"
+  },
+  {
+   "title": "2023 10 28 若シャチリーグ（U10） 062後半 GRANZ VS 西枇 アジマ河川敷グランド Rev0 Shamoto",
+   "video_id": "nHErchWA3yM",
+   "playlist_id": "PLxDo-sIaCNdbYhKjickAVJJ1Jb7gSaZUw"
+  },
+  {
+   "title": "2023 09 23 【三重予選】U10 4ｖ4 全国大会予選in三重 01 SR5 VS Orange LA vita FUTSALPLACE三雲 Rev0 Shamoto",
+   "video_id": "Cq4Fl62tgno",
+   "playlist_id": "PLxDo-sIaCNdbYhKjickAVJJ1Jb7gSaZUw"
+  },
+  {
+   "title": "2023 09 23 【三重予選】U10 4ｖ4 全国大会予選in三重 02 SR5 VS Yellow LA vita FUTSALPLACE三雲 Rev0 Shamoto",
+   "video_id": "3bK_yCpNx8c",
+   "playlist_id": "PLxDo-sIaCNdbYhKjickAVJJ1Jb7gSaZUw"
+  },
+  {
+   "title": "2023 09 23 【三重予選】U10 4ｖ4 全国大会予選in三重 03 SR5 VS Purple LA vita FUTSALPLACE三雲 Rev0 Shamoto",
+   "video_id": "exbfVncS7Y0",
+   "playlist_id": "PLxDo-sIaCNdbYhKjickAVJJ1Jb7gSaZUw"
+  },
+  {
+   "title": "2023 09 23 【三重予選】U10 4ｖ4 全国大会予選in三重 04 SR5 VS Marble LA vita FUTSALPLACE三雲 Rev0 Shamoto",
+   "video_id": "UVrxe6n4qGI",
+   "playlist_id": "PLxDo-sIaCNdbYhKjickAVJJ1Jb7gSaZUw"
+  },
+  {
+   "title": "2023 05 20 TMU11 019 GRANZ VS 長久手 桃ケ丘小学校 Rev0",
+   "video_id": "bMVtqiQDr_k",
+   "playlist_id": "PLxDo-sIaCNdbYhKjickAVJJ1Jb7gSaZUw"
+  },
+  {
+   "title": "2023 05 20 TMU11 018 GRANZ VS 長久手 桃ケ丘小学校 Rev0",
+   "video_id": "52c_XpkLF_c",
+   "playlist_id": "PLxDo-sIaCNdbYhKjickAVJJ1Jb7gSaZUw"
+  },
+  {
+   "title": "2023 05 20 TMU11 017 GRANZ VS 長久手 桃ケ丘小学校 Rev0",
+   "video_id": "kLdhP2iIkEo",
+   "playlist_id": "PLxDo-sIaCNdbYhKjickAVJJ1Jb7gSaZUw"
+  },
+  {
+   "title": "2023 05 20 TMU11 016 GRANZ VS 長久手 桃ケ丘小学校 Rev0",
+   "video_id": "00sRtO8ZAak",
+   "playlist_id": "PLxDo-sIaCNdbYhKjickAVJJ1Jb7gSaZUw"
+  },
+  {
+   "title": "2023 05 20 TMU11 015 GRANZ VS 長久手 桃ケ丘小学校 Rev0",
+   "video_id": "U70gvV09HW4",
+   "playlist_id": "PLxDo-sIaCNdbYhKjickAVJJ1Jb7gSaZUw"
+  },
+  {
+   "title": "2023 05 20 TMU11 014 GRANZ VS 長久手 桃ケ丘小学校 Rev0",
+   "video_id": "tTOi63E6rSg",
+   "playlist_id": "PLxDo-sIaCNdbYhKjickAVJJ1Jb7gSaZUw"
+  },
+  {
+   "title": "2023 05 20 TMU11 013 GRANZ VS 長久手 桃ケ丘小学校 Rev0",
+   "video_id": "LOIuOMfUpck",
+   "playlist_id": "PLxDo-sIaCNdbYhKjickAVJJ1Jb7gSaZUw"
+  },
+  {
+   "title": "2023 04 16 TMU10 002 GRANZ VS EAST 桃ケ丘小学校 Rev0",
+   "video_id": "oqbEdBuq7rQ",
+   "playlist_id": "PLxDo-sIaCNdbYhKjickAVJJ1Jb7gSaZUw"
+  },
+  {
+   "title": "2023 04 16 TMU10 001 GRANZ VS EAST 桃ケ丘小学校 Rev0",
+   "video_id": "JRriEpwcLWE",
+   "playlist_id": "PLxDo-sIaCNdbYhKjickAVJJ1Jb7gSaZUw"
+  },
+  {
+   "title": "2023 02 25 TMU09 11 GRANZ VS 尾張FC 河北グランド Rev0 Hidaka",
+   "video_id": "FZJRhtZRc0Q",
+   "playlist_id": "PLxDo-sIaCNdYr6HnsLs_lfaGJHXhXwNH-"
+  },
+  {
+   "title": "2023 02 25 TMU09 12 GRANZ VS 尾張FC 河北グランド Rev0 Hidaka",
+   "video_id": "jhdOWsIFXvM",
+   "playlist_id": "PLxDo-sIaCNdYr6HnsLs_lfaGJHXhXwNH-"
+  },
+  {
+   "title": "2023 02 25 TMU09 13 GRANZ VS 尾張FC 河北グランド Rev0 Hidaka",
+   "video_id": "cqOgL39F_xo",
+   "playlist_id": "PLxDo-sIaCNdYr6HnsLs_lfaGJHXhXwNH-"
+  },
+  {
+   "title": "2023 02 25 TMU09 14 GRANZ VS 尾張FC 河北グランド Rev0 Hidaka",
+   "video_id": "dh45_6EDCp4",
+   "playlist_id": "PLxDo-sIaCNdYr6HnsLs_lfaGJHXhXwNH-"
+  },
+  {
+   "title": "2023 02 25 TMU09 15 GRANZ VS 尾張FC 河北グランド Rev0 Hidaka",
+   "video_id": "V5r92foWg84",
+   "playlist_id": "PLxDo-sIaCNdYr6HnsLs_lfaGJHXhXwNH-"
+  },
+  {
+   "title": "2023 02 25 TMU09 16 GRANZ VS 尾張FC 河北グランド Rev0 Hidaka",
+   "video_id": "CQhyEksRxhc",
+   "playlist_id": "PLxDo-sIaCNdYr6HnsLs_lfaGJHXhXwNH-"
+  },
+  {
+   "title": "2023 02 25 TMU09 17 GRANZ VS 尾張FC 河北グランド Rev0 Hidaka",
+   "video_id": "tCp5TfcHz_o",
+   "playlist_id": "PLxDo-sIaCNdYr6HnsLs_lfaGJHXhXwNH-"
+  },
+  {
+   "title": "2023 02 25 TMU09 18 GRANZ VS 尾張FC 河北グランド Rev0 Hidaka",
+   "video_id": "Sb3vz_gOKng",
+   "playlist_id": "PLxDo-sIaCNdYr6HnsLs_lfaGJHXhXwNH-"
+  },
+  {
+   "title": "2023 02 25 TMU09 19 GRANZ VS 尾張FC 河北グランド Rev0 Hidaka",
+   "video_id": "cDgNXgFUJ2E",
+   "playlist_id": "PLxDo-sIaCNdYr6HnsLs_lfaGJHXhXwNH-"
+  },
+  {
+   "title": "2023 02 23 マリンカップU09一位リーグ 31前半 GRANZ VS 瀬戸FC 瀬戸SOLAN小学校 Rev0 Hidaka",
+   "video_id": "qJ8fWoJLP1E",
+   "playlist_id": "PLxDo-sIaCNdYr6HnsLs_lfaGJHXhXwNH-"
+  },
+  {
+   "title": "2023 02 23 マリンカップU09一位リーグ 32後半 GRANZ VS 瀬戸FC 瀬戸SOLAN小学校 Rev0 Hidaka",
+   "video_id": "XwWT0royweA",
+   "playlist_id": "PLxDo-sIaCNdYr6HnsLs_lfaGJHXhXwNH-"
+  },
+  {
+   "title": "2023 02 23 マリンカップU09一位リーグ 41前半 GRANZ VS ラランジャ豊川 瀬戸SOLAN小学校 Rev0 Hidaka",
+   "video_id": "KV0REaibb7Y",
+   "playlist_id": "PLxDo-sIaCNdYr6HnsLs_lfaGJHXhXwNH-"
+  },
+  {
+   "title": "2023 02 23 マリンカップU09一位リーグ 42後半 GRANZ VS ラランジャ豊川 瀬戸SOLAN小学校 Rev0 Hidaka",
+   "video_id": "lcGfPDwwIc0",
+   "playlist_id": "PLxDo-sIaCNdYr6HnsLs_lfaGJHXhXwNH-"
+  },
+  {
+   "title": "2023 01 22 東尾張U09交流大会 11前半 GRANZ VS EAST ひかりグランド Rev0 Hidaka",
+   "video_id": "TaD91cJ3hVI",
+   "playlist_id": "PLxDo-sIaCNdYr6HnsLs_lfaGJHXhXwNH-"
+  },
+  {
+   "title": "2023 01 22 東尾張U09交流大会 12後半 GRANZ VS EAST ひかりグランド Rev0 Hidaka",
+   "video_id": "SfeIWEvMx9M",
+   "playlist_id": "PLxDo-sIaCNdYr6HnsLs_lfaGJHXhXwNH-"
+  },
+  {
+   "title": "2022 12 04 GRANZ対抗桃黄銀赤緑青戦 決勝戦(PK戦) ピンク VS グリーン 桃ケ丘小学校 Rev0",
+   "video_id": "brJBrxTYGVc",
+   "playlist_id": "PLxDo-sIaCNdYr6HnsLs_lfaGJHXhXwNH-"
+  },
+  {
+   "title": "2022 09 03 ナカジツカップU09 21前半 GRANZ VS 落合 ひかりグランド Rev0",
+   "video_id": "gb_jBZBOkDM",
+   "playlist_id": "PLxDo-sIaCNdYr6HnsLs_lfaGJHXhXwNH-"
+  },
+  {
+   "title": "2022 09 03 ナカジツカップU09 22後半 GRANZ VS 落合 ひかりグランド Rev0",
+   "video_id": "g6CHLE_RU0g",
+   "playlist_id": "PLxDo-sIaCNdYr6HnsLs_lfaGJHXhXwNH-"
+  },
+  {
+   "title": "2022 09 03 TMU09 31 GRANZ VS 落合 ひかりグランド Rev0",
+   "video_id": "R6SZER-rHGo",
+   "playlist_id": "PLxDo-sIaCNdYr6HnsLs_lfaGJHXhXwNH-"
+  },
+  {
+   "title": "2022 09 03 TMU09 32 GRANZ VS 落合 ひかりグランド Rev0",
+   "video_id": "NXMCu5rCDnE",
+   "playlist_id": "PLxDo-sIaCNdYr6HnsLs_lfaGJHXhXwNH-"
+  },
+  {
+   "title": "2022 02 27 TM 01（U08） GRANZ VS FIT 春日井総合体育館グランド Rev0",
+   "video_id": "ZTvrwyOyDAQ",
+   "playlist_id": "PLxDo-sIaCNdZRSPhj3ikxZxcvY7-f7X-m"
+  },
+  {
+   "title": "2022 02 27 TM 02（U08） GRANZ VS FIT 春日井総合体育館グランド Rev0",
+   "video_id": "KbLHCaImZRE",
+   "playlist_id": "PLxDo-sIaCNdZRSPhj3ikxZxcvY7-f7X-m"
+  }
+ ],
+ "ambiguous_videos": [
+  {
+   "title": "2025 08 30 TM（U12） 034 GRANZ VS 神領FC 桃ケ丘小学校 Rev0",
+   "video_id": "cz5z2YJDubQ"
+  },
+  {
+   "title": "2023 07 23 若シャチリーグ（U10）031前半 GRANZ VS 大口 桃ケ丘小学校 Rev0",
+   "video_id": "uJRslQDAtFM"
+  },
+  {
+   "title": "2023 07 23 若シャチリーグ（U10）032後半 GRANZ VS 大口 桃ケ丘小学校 Rev0",
+   "video_id": "nQqcaOd48Ys"
+  },
+  {
+   "title": "2022 05 15 TMU09 11 GRANZ VS 神領FC 桃ケ丘小学校 Rev0",
+   "video_id": "sz44DN_CRXE"
+  },
+  {
+   "title": "2022 05 15 TMU09 12 GRANZ VS 神領FC 桃ケ丘小学校 Rev0",
+   "video_id": "L_FlpryV4ZI"
+  },
+  {
+   "title": "2022 05 15 TMU09 13 GRANZ VS 神領FC 桃ケ丘小学校 Rev0",
+   "video_id": "PpBu7Reihgo"
+  },
+  {
+   "title": "2022 05 15 TMU09 14 GRANZ VS 神領FC 桃ケ丘小学校 Rev0",
+   "video_id": "LIfvhDDbr9c"
+  },
+  {
+   "title": "2022 05 15 TMU09 15 GRANZ VS 神領FC 桃ケ丘小学校 Rev0",
+   "video_id": "YD2PzdILJHY"
+  },
+  {
+   "title": "2022 05 15 TMU09 16 GRANZ VS 神領FC 桃ケ丘小学校 Rev0",
+   "video_id": "V-IzFde_A-w"
+  },
+  {
+   "title": "2022 05 15 TMU09 17 GRANZ VS 神領FC 桃ケ丘小学校 Rev0",
+   "video_id": "uflopnAd3WA"
+  },
+  {
+   "title": "2022 05 15 TMU09 18 GRANZ VS 神領FC 桃ケ丘小学校 Rev0",
+   "video_id": "tD1YDQ6mAAM"
+  },
+  {
+   "title": "2022 05 15 TMU09 19 GRANZ VS 神領FC 桃ケ丘小学校 Rev0",
+   "video_id": "ByB6uGRv2cc"
+  },
+  {
+   "title": "2022 04 10 TM（U09） 01 GRANZ VS FIT 桃ケ丘小学校 Rev0",
+   "video_id": "oXCSIkfDhT8"
+  },
+  {
+   "title": "2022 04 10 TM（U09） 02 GRANZ VS FIT 桃ケ丘小学校 Rev0",
+   "video_id": "vO9nECTX9W8"
+  },
+  {
+   "title": "2022 04 10 TM（U09） 03 GRANZ VS FIT 桃ケ丘小学校 Rev0 Hayashi",
+   "video_id": "c73LkBFe1A8"
+  },
+  {
+   "title": "2022 04 10 TM（U09） 03 GRANZ VS FIT 桃ケ丘小学校 Rev0",
+   "video_id": "Jdpn7ENVYmE"
+  },
+  {
+   "title": "2022 04 10 TM（U09） 04 GRANZ VS FIT 桃ケ丘小学校 Rev0 Hayashi",
+   "video_id": "h0qy0P4YEUY"
+  },
+  {
+   "title": "2022 04 10 TM（U09） 04 GRANZ VS FIT 桃ケ丘小学校 Rev0",
+   "video_id": "6R4jjE0-0rw"
+  },
+  {
+   "title": "2022 04 10 TM（U09） 05 GRANZ VS FIT 桃ケ丘小学校 Rev0 Hayashi",
+   "video_id": "ICdtQ7Z6PnQ"
+  },
+  {
+   "title": "2022 04 10 TM（U09） 05 GRANZ VS FIT 桃ケ丘小学校 Rev0",
+   "video_id": "b5ychcAoKBA"
+  },
+  {
+   "title": "2022 04 10 TM（U09） 06 GRANZ VS FIT 桃ケ丘小学校 Rev0 Hayashi",
+   "video_id": "F_jO3Xe9JV8"
+  },
+  {
+   "title": "2022 04 10 TM（U09） 06 GRANZ VS FIT 桃ケ丘小学校 Rev0",
+   "video_id": "w8Rct5tV8U4"
+  },
+  {
+   "title": "2022 04 10 TM（U09） 07 GRANZ VS FIT 桃ケ丘小学校 Rev0 Hayashi",
+   "video_id": "17yUEF7K7os"
+  },
+  {
+   "title": "2022 04 10 TM（U09） 07 GRANZ VS FIT 桃ケ丘小学校 Rev0",
+   "video_id": "ElDHADbnN2o"
+  },
+  {
+   "title": "2022 04 10 TM（U09） 08 GRANZ VS FIT 桃ケ丘小学校 Rev0",
+   "video_id": "_1UqKa9s09I"
+  },
+  {
+   "title": "2022 04 10 TM（U09） 09 GRANZ VS FIT 桃ケ丘小学校 Rev0 Hayashi",
+   "video_id": "M9hlYnoMKmQ"
+  },
+  {
+   "title": "2022 04 10 TM（U09） 09 GRANZ VS FIT 桃ケ丘小学校 Rev0",
+   "video_id": "0KdclzMRKZc"
+  },
+  {
+   "title": "2021 11 21 TM 01U08 GRANZ VS トライル 森林公園運動広場 Rev0_Katayama",
+   "video_id": "DPU3-bZKodM"
+  },
+  {
+   "title": "2021 11 21 TM 02U08 GRANZ VS トライル 森林公園運動広場 Rev0_Katayama",
+   "video_id": "ZJ9wfNJXPFs"
+  },
+  {
+   "title": "2021 11 21 TM 03U08 GRANZ VS トライル 森林公園運動広場 Rev0_Katayama",
+   "video_id": "dttQOIHz5NI"
+  },
+  {
+   "title": "2021 11 21 TM 04U08 GRANZ VS トライル 森林公園運動広場 Rev0_Katayama",
+   "video_id": "K2PmUG6BquY"
+  },
+  {
+   "title": "2021 11 21 TM 05U08 GRANZ VS トライル 森林公園運動広場 Rev0_Katayama",
+   "video_id": "1fbQ43E1Fks"
+  },
+  {
+   "title": "2021 11 21 TM 06U08 GRANZ VS トライル 森林公園運動広場 Rev0",
+   "video_id": "nkTSWwN0rAw"
+  },
+  {
+   "title": "2021 11 21 TM 07U08 GRANZ VS トライル 森林公園運動広場 Rev0 Katayama",
+   "video_id": "w7Cq_pHYBWA"
+  },
+  {
+   "title": "2021 11 21 TM 08U08 GRANZ VS トライル 森林公園運動広場 Rev0 Katayama",
+   "video_id": "SbGnTFca3_o"
+  },
+  {
+   "title": "2021 11 21 TM 09U08 GRANZ VS トライル 森林公園運動広場 Rev0 Katayama",
+   "video_id": "7VevcV3xWXA"
+  },
+  {
+   "title": "2021 11 21 TM 10U08 GRANZ VS トライル 森林公園運動広場 Rev0 Katayama",
+   "video_id": "RECUu93EJ9E"
+  },
+  {
+   "title": "2021 11 21 TM 11U08 GRANZ VS トライル 森林公園運動広場 Rev0 Katayama",
+   "video_id": "i_J-_11jj1Y"
+  },
+  {
+   "title": "2021 11 21 TM 12U08 GRANZ VS トライル 森林公園運動広場 Rev0 Katayama",
+   "video_id": "dfOu8HPfRGQ"
+  }
+ ]
+}
